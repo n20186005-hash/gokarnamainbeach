@@ -4,8 +4,20 @@ import WeatherSection from '../../components/WeatherSection.astro';
 import TidesSection from '../../components/TidesSection.astro';
 import { place, sourceLinks } from '../../data/place';
 import { enAttractionSchema } from '../../data/enGuide';
+import { TOPICS } from '../../data/topics';
 
 export const prerender = false;
+
+const todoTopics = [
+  'mahabaleshwar-temple',
+  'maha-ganapati-temple',
+  'koti-tirtha',
+  'car-street-walk',
+  'beach-pilgrimage-customs',
+  '90-minute-visit',
+  'half-day-temple-beach',
+  'one-day-gokarna',
+].map((s) => ({ slug: s, title: TOPICS[s].title }));
 
 const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefined)];
 ---
@@ -82,5 +94,24 @@ const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefine
 
   <section class="shell py-18 md:py-24">
     <p class="text-xs leading-6 text-slate-400">References: <a class="underline" href={sourceLinks.district} rel="noreferrer">Uttara Kannada district</a> · <a class="underline" href={sourceLinks.stateTourism} rel="noreferrer">Karnataka Tourism — Gokarna</a></p>
+  </section>
+
+  <section class="bg-ocean-50 py-18 md:py-24">
+    <div class="shell">
+      <div class="max-w-3xl">
+        <p class="eyebrow">Specific guides</p>
+        <h2 class="section-title mt-3">Things to do, topic by topic</h2>
+      </div>
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {todoTopics.map((t) => (
+          <a href={`/en/${t.slug}/`} class="group rounded-2xl border border-ocean-900/10 bg-white p-5 no-underline transition hover:border-ocean-700/40 hover:shadow-md">
+            <p class="font-extrabold text-ocean-900 group-hover:text-ocean-700">{t.title}</p>
+          </a>
+        ))}
+      </div>
+      <div class="mt-8">
+        <a href="/en/" class="rounded-full bg-ocean-900 px-5 py-3 text-sm font-extrabold text-white no-underline hover:bg-ocean-700">Back to guide</a>
+      </div>
+    </div>
   </section>
 </BaseLayout>

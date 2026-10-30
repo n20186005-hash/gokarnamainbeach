@@ -5,8 +5,14 @@ import WeatherSection from '../../components/WeatherSection.astro';
 import TidesSection from '../../components/TidesSection.astro';
 import { place, sourceLinks } from '../../data/place';
 import { enFaq, enAttractionSchema, enFaqSchema } from '../../data/enGuide';
+import { TOPICS, GROUP_LABELS, type TopicGroup } from '../../data/topics';
 
 export const prerender = false;
+
+const groups = (Object.keys(GROUP_LABELS) as TopicGroup[]).map((g) => ({
+  label: GROUP_LABELS[g],
+  topics: Object.values(TOPICS).filter((t) => t.group === g),
+}));
 
 const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefined), enFaqSchema()];
 ---
@@ -243,6 +249,29 @@ const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefine
         <a href="/en/things-to-do/" class="rounded-full bg-ocean-900 px-5 py-3 text-sm font-extrabold text-white no-underline hover:bg-ocean-700">Things to do — full guide</a>
         <a href="/en/nearby-beaches/" class="rounded-full border border-ocean-900/15 px-5 py-3 text-sm font-bold text-ocean-900 no-underline hover:bg-ocean-50">Nearby beaches</a>
       </div>
+    </div>
+  </section>
+
+  <section id="topics" class="shell py-18 md:py-24">
+    <div class="max-w-3xl">
+      <p class="eyebrow">Specific guides</p>
+      <h2 class="section-title mt-3">Topic-by-topic answers</h2>
+      <p class="lead mt-5">Focused guides for the questions travellers ask most — arrival and access, food, other beaches, temples, itineraries and where to stay.</p>
+    </div>
+    <div class="mt-10 space-y-10">
+      {groups.map((g) => (
+        <div>
+          <p class="text-xs font-extrabold uppercase tracking-[.14em] text-temple-500">{g.label}</p>
+          <div class="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {g.topics.map((t) => (
+              <a href={`/en/${t.slug}/`} class="group rounded-2xl border border-ocean-900/10 bg-white p-5 no-underline transition hover:border-ocean-700/40 hover:shadow-md">
+                <p class="font-extrabold text-ocean-900 group-hover:text-ocean-700">{t.title}</p>
+                <p class="mt-2 text-sm leading-6 text-slate-500">{t.lead}</p>
+              </a>
+            ))}
+          </div>
+        </div>
+      ))}
     </div>
   </section>
 

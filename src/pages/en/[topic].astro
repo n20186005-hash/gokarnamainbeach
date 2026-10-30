@@ -1,0 +1,18 @@
+---
+import TopicPage from '../../components/TopicPage.astro';
+import { TOPIC_SLUGS, getTopic } from '../../data/topics';
+
+export const prerender = false;
+// Any slug not in getStaticPaths returns 404 automatically (no SSR crash).
+export const dynamicParams = false;
+
+export function getStaticPaths() {
+  return TOPIC_SLUGS.map((slug) => ({
+    params: { topic: slug },
+    props: { topic: getTopic(slug)! },
+  }));
+}
+const { topic } = Astro.props;
+---
+
+<TopicPage topic={topic} />
