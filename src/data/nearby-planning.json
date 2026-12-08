@@ -1,0 +1,444 @@
+{
+  "mirjan-fort": {
+    "duration": "45–60",
+    "en": {
+      "base": "Kumta",
+      "terrain": "Uneven laterite paths and exposed courtyards",
+      "tip": "Walk the main gateway and inner courtyard first. Give the wells and ramparts another circuit if the surface is dry."
+    },
+    "kn": {
+      "base": "ಕುಮಟಾ",
+      "terrain": "ಏರುಪೇರಿನ ಜಂಬಿಟ್ಟಿಗೆ ಹಾದಿ ಮತ್ತು ಬಯಲು ಅಂಗಳಗಳು",
+      "tip": "ಮುಖ್ಯ ದ್ವಾರ ಮತ್ತು ಒಳ ಅಂಗಳವನ್ನು ಮೊದಲು ನೋಡಿ. ನೆಲ ಒಣಗಿದ್ದರೆ ಬಾವಿ ಮತ್ತು ಕೋಟೆಗೋಡೆಯ ಭಾಗಕ್ಕೆ ಮತ್ತೊಂದು ಸುತ್ತು ಹಾಕಿ."
+    }
+  },
+  "yana-caves": {
+    "duration": "90–120",
+    "en": {
+      "base": "Kumta or Sirsi",
+      "terrain": "Forest approach with stairs and rock passages",
+      "tip": "Leave extra time for the climb. If you want a shorter visit, view the towers from the outdoor approach and skip the inner passage."
+    },
+    "kn": {
+      "base": "ಕುಮಟಾ ಅಥವಾ ಶಿರಸಿ",
+      "terrain": "ಮೆಟ್ಟಿಲು ಮತ್ತು ಬಂಡೆಯ ಕಿರಿದಾರಿ ಇರುವ ಕಾಡಿನ ಹಾದಿ",
+      "tip": "ಏರಲು ಹೆಚ್ಚು ಸಮಯ ಇಡಿ. ಚಿಕ್ಕ ಭೇಟಿಗೆ ಹೊರಗಿನ ದಾರಿಯಿಂದ ಶಿಖರಗಳನ್ನು ನೋಡಿ, ಒಳಗಿನ ಕಿರಿದಾರಿಯನ್ನು ಬಿಡಿ."
+    }
+  },
+  "vibhuthi-falls": {
+    "duration": "45–75",
+    "en": {
+      "base": "Ankola or Gokarna",
+      "terrain": "Forest footpath and wet rocks near the falls",
+      "tip": "See the cascade from the end of the visitor trail. Keep a dry pair of shoes for the drive back during the rainy season."
+    },
+    "kn": {
+      "base": "ಅಂಕೋಲಾ ಅಥವಾ ಗೋಕರ್ಣ",
+      "terrain": "ಕಾಡಿನ ಕಾಲುದಾರಿ ಮತ್ತು ಜಲಪಾತದ ಬಳಿಯ ಒದ್ದೆ ಬಂಡೆಗಳು",
+      "tip": "ಸಂದರ್ಶಕರ ದಾರಿಯ ಕೊನೆಯಿಂದ ಧಾರೆ ನೋಡಿ. ಮಳೆಗಾಲದಲ್ಲಿ ಮರಳುವ ಪ್ರಯಾಣಕ್ಕೆ ಒಣ ಪಾದರಕ್ಷೆ ಇಟ್ಟುಕೊಳ್ಳಿ."
+    }
+  },
+  "nadhibag-beach": {
+    "duration": "25–45",
+    "en": {
+      "base": "Ankola",
+      "terrain": "Open sand and a tidal river mouth",
+      "tip": "Make the open bay your turnaround. Keep children and bags on the dry upper beach away from channel flow."
+    },
+    "kn": {
+      "base": "ಅಂಕೋಲಾ",
+      "terrain": "ತೆರೆದ ಮರಳು ಮತ್ತು ಉಬ್ಬರವಿಳಿತದ ನದೀಮುಖ",
+      "tip": "ತೆರೆದ ಕೊಲ್ಲಿಯ ಬಳಿಯೇ ಹಿಂದಿರುಗಿ. ಮಕ್ಕಳು ಮತ್ತು ಸಾಮಾನುಗಳನ್ನು ಕಾಲುವೆಯ ಹರಿವಿನಿಂದ ದೂರದ ಒಣ ತೀರದಲ್ಲಿಡಿ."
+    }
+  },
+  "apsarakonda-falls": {
+    "duration": "35–60",
+    "en": {
+      "base": "Honnavar",
+      "terrain": "Downhill approach with damp steps near the falls",
+      "tip": "Keep the waterfall descent and beach visit separate so you have time to climb back to the road."
+    },
+    "kn": {
+      "base": "ಹೊನ್ನಾವರ",
+      "terrain": "ಜಲಪಾತದ ಬಳಿಗೆ ಇಳಿಜಾರು ದಾರಿ ಮತ್ತು ತೇವ ಮೆಟ್ಟಿಲುಗಳು",
+      "tip": "ರಸ್ತೆಗೆ ಮರಳಿ ಏರಲು ಸಮಯ ಉಳಿಸುವಂತೆ ಜಲಪಾತದ ಇಳಿಜಾರು ಮತ್ತು ಕಡಲತೀರದ ಭೇಟಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಯೋಜಿಸಿ."
+    }
+  },
+  "sharavathi-mangrove-boardwalk": {
+    "duration": "30–60",
+    "en": {
+      "base": "Honnavar",
+      "terrain": "Raised wooden deck above tidal mud",
+      "tip": "Pause where the deck opens to the river and watch from the side so others can pass."
+    },
+    "kn": {
+      "base": "ಹೊನ್ನಾವರ",
+      "terrain": "ಉಬ್ಬರವಿಳಿತದ ಕೆಸರಿನ ಮೇಲಿರುವ ಮರದ ನಡಿಗೆದಾರಿ",
+      "tip": "ನದಿಯ ನೋಟ ತೆರೆದುಕೊಳ್ಳುವ ಕಡೆ ಇತರರು ಹಾದುಹೋಗಲು ಜಾಗಬಿಟ್ಟು ಪಕ್ಕದಿಂದ ನೋಡಿ."
+    }
+  },
+  "sharavati-backwaters": {
+    "duration": "60–90",
+    "en": {
+      "base": "Honnavar",
+      "terrain": "Jetty steps and boat transfer",
+      "tip": "Choose a ride returning to the same jetty if you have a driver waiting. Set the return time before boarding."
+    },
+    "kn": {
+      "base": "ಹೊನ್ನಾವರ",
+      "terrain": "ದೋಣಿಕಟ್ಟೆಯ ಮೆಟ್ಟಿಲು ಮತ್ತು ದೋಣಿಗೆ ಹತ್ತುವಿಕೆ",
+      "tip": "ಚಾಲಕರು ಕಾಯುತ್ತಿದ್ದರೆ ಅದೇ ದೋಣಿಕಟ್ಟೆಗೆ ಮರಳುವ ವಿಹಾರ ಆಯ್ದುಕೊಳ್ಳಿ. ಹತ್ತುವ ಮೊದಲು ಮರಳುವ ಸಮಯ ನಿಗದಿಪಡಿಸಿ."
+    }
+  },
+  "tilmati-beach": {
+    "duration": "60–90",
+    "en": {
+      "base": "Karwar or Majali",
+      "terrain": "Rocky approach to a small cove",
+      "tip": "Use grip shoes on the Majali approach. If waves reach the rocks, enjoy the view from the approach and turn back."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ ಅಥವಾ ಮಾಜಾಳಿ",
+      "terrain": "ಸಣ್ಣ ಕೊಲ್ಲಿಗೆ ಬಂಡೆಯ ಹಾದಿ",
+      "tip": "ಮಾಜಾಳಿ ದಾರಿಯಲ್ಲಿ ಹಿಡಿತದ ಪಾದರಕ್ಷೆ ಬಳಸಿ. ಅಲೆಗಳು ಬಂಡೆ ತಲುಪಿದರೆ ದಾರಿಯಿಂದ ನೋಟ ನೋಡಿ ಹಿಂದಿರುಗಿ."
+    }
+  },
+  "belekan-beach": {
+    "duration": "25–45",
+    "en": {
+      "base": "Gokarna",
+      "terrain": "Village road and sandy inlet edge",
+      "tip": "Stop where you can see the moored boats, then return to the village road before starting any longer coastal walk."
+    },
+    "kn": {
+      "base": "ಗೋಕರ್ಣ",
+      "terrain": "ಊರಿನ ರಸ್ತೆ ಮತ್ತು ಒಳಕೊಲ್ಲಿಯ ಮರಳು ಅಂಚು",
+      "tip": "ನಿಲ್ಲಿಸಿರುವ ದೋಣಿಗಳು ಕಾಣುವಲ್ಲಿ ನಿಲ್ಲಿ. ಕರಾವಳಿಯ ಉದ್ದ ನಡಿಗೆ ಆರಂಭಿಸುವ ಮೊದಲು ಊರಿನ ರಸ್ತೆಗೆ ಮರಳಿ."
+    }
+  },
+  "sathodi-falls": {
+    "duration": "60–90",
+    "en": {
+      "base": "Yellapur",
+      "terrain": "Forest path ending at a rocky pool",
+      "tip": "Allow more road time than walking time if coming from Yellapur. Carry water and keep back from the wet pool margin."
+    },
+    "kn": {
+      "base": "ಯಲ್ಲಾಪುರ",
+      "terrain": "ಬಂಡೆಯ ಕೊಳದ ಬಳಿ ಮುಗಿಯುವ ಕಾಡಿನ ದಾರಿ",
+      "tip": "ಯಲ್ಲಾಪುರದಿಂದ ಬರುವಾಗ ನಡೆಯುವುದಕ್ಕಿಂತ ರಸ್ತೆ ಪ್ರಯಾಣಕ್ಕೆ ಹೆಚ್ಚು ಸಮಯ ಇಡಿ. ನೀರು ತನ್ನಿ, ಕೊಳದ ಒದ್ದೆ ಅಂಚಿನಿಂದ ದೂರವಿರಿ."
+    }
+  },
+  "magod-falls": {
+    "duration": "30–50",
+    "en": {
+      "base": "Yellapur",
+      "terrain": "Handrailed approach from parking to lookout",
+      "tip": "Wait briefly at the lookout if a cloud moves across the upper drop. The lower fall is a separate view down the same gorge."
+    },
+    "kn": {
+      "base": "ಯಲ್ಲಾಪುರ",
+      "terrain": "ವಾಹನ ನಿಲ್ದಾಣದಿಂದ ಹಿಡಿಕಂಬವಿರುವ ವೀಕ್ಷಣಾ ದಾರಿ",
+      "tip": "ಮೇಲಿನ ಧಾರೆಯನ್ನು ಮೋಡ ಮುಚ್ಚಿದರೆ ವೀಕ್ಷಣಾ ಸ್ಥಳದಲ್ಲಿ ಸ್ವಲ್ಪ ಕಾಯಿರಿ. ಅದೇ ಕಣಿವೆಯ ಕೆಳಗಿನ ಧಾರೆಯನ್ನೂ ಗಮನಿಸಿ."
+    }
+  },
+  "jenukallu-gudda": {
+    "duration": "20–40",
+    "en": {
+      "base": "Yellapur",
+      "terrain": "Hill viewpoint with exposed edges",
+      "tip": "Pair the viewpoint with Magod while you still have daylight for the return drive. Stay on the established viewing side."
+    },
+    "kn": {
+      "base": "ಯಲ್ಲಾಪುರ",
+      "terrain": "ತೆರೆದ ಅಂಚುಳ್ಳ ಬೆಟ್ಟದ ವೀಕ್ಷಣಾ ಸ್ಥಳ",
+      "tip": "ವಾಹನದಲ್ಲಿ ಮರಳಲು ಬೆಳಕಿರುವಾಗ ಮಾಗೋಡು ಭೇಟಿಯೊಂದಿಗೆ ಈ ನೋಟ ಸೇರಿಸಿ. ನಿಗದಿತ ವೀಕ್ಷಣಾ ಭಾಗದಲ್ಲೇ ಇರಿ."
+    }
+  },
+  "dandeli-wildlife-sanctuary": {
+    "duration": "120–180",
+    "en": {
+      "base": "Dandeli or Kulgi",
+      "terrain": "Forest routes vary with the booked activity",
+      "tip": "Reserve a buffer before your reporting time and keep the rest of your day flexible around the booked forest activity."
+    },
+    "kn": {
+      "base": "ದಾಂಡೇಲಿ ಅಥವಾ ಕುಳಗಿ",
+      "terrain": "ಕಾಯ್ದಿರಿಸಿದ ಚಟುವಟಿಕೆಗೆ ಅನುಗುಣವಾಗಿ ಕಾಡಿನ ಮಾರ್ಗ ಬದಲಾಗುತ್ತದೆ",
+      "tip": "ನಿಗದಿತ ಹಾಜರಾತಿ ಸಮಯಕ್ಕೂ ಮೊದಲು ತಲುಪಲು ಸ್ವಲ್ಪ ಸಮಯ ಇಡಿ. ಉಳಿದ ದಿನದ ಭೇಟಿಗಳನ್ನು ಅರಣ್ಯ ಚಟುವಟಿಕೆಗೆ ಹೊಂದಿಸಿ."
+    }
+  },
+  "murudeshwar-temple": {
+    "duration": "60–90",
+    "en": {
+      "base": "Murudeshwar or Bhatkal",
+      "terrain": "Forecourt, shrine approaches and raised statue area",
+      "tip": "See the gopuram and statue from the public grounds first if the darshan queue is long."
+    },
+    "kn": {
+      "base": "ಮುರುಡೇಶ್ವರ ಅಥವಾ ಭಟ್ಕಳ",
+      "terrain": "ಅಂಗಳ, ಸನ್ನಿಧಿಯ ದಾರಿ ಮತ್ತು ಎತ್ತರದ ಮೂರ್ತಿ ಪ್ರದೇಶ",
+      "tip": "ದರ್ಶನದ ಸರದಿ ಉದ್ದವಿದ್ದರೆ ಮೊದಲು ಸಾರ್ವಜನಿಕ ಆವರಣದಿಂದ ಗೋಪುರ ಮತ್ತು ಮೂರ್ತಿ ನೋಡಿ."
+    }
+  },
+  "karwar-beach": {
+    "duration": "30–60",
+    "en": {
+      "base": "Karwar",
+      "terrain": "Town-side approach and open sandy shore",
+      "tip": "Take the short shore walk on its own, or give the nearby warship museum a separate ticket and time window."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ",
+      "terrain": "ನಗರದ ಪ್ರವೇಶದ ದಾರಿ ಮತ್ತು ತೆರೆದ ಮರಳುತೀರ",
+      "tip": "ತೀರದ ಚಿಕ್ಕ ನಡಿಗೆಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಮಾಡಿ. ಪಕ್ಕದ ಯುದ್ಧನೌಕೆ ಸಂಗ್ರಹಾಲಯಕ್ಕೆ ಬೇರೆ ಟಿಕೆಟ್ ಮತ್ತು ಸಮಯ ಇಡಿ."
+    }
+  },
+  "devbagh-beach": {
+    "duration": "60–90",
+    "en": {
+      "base": "Karwar",
+      "terrain": "Provider-dependent approach and open sand",
+      "tip": "Set the return pickup when arranging access. Take a filled bottle if walking away from your landing."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ",
+      "terrain": "ಸೇವಾದಾರರ ವ್ಯವಸ್ಥೆಯ ಪ್ರವೇಶ ಮತ್ತು ತೆರೆದ ಮರಳು",
+      "tip": "ಪ್ರವೇಶ ಏರ್ಪಡಿಸುವಾಗಲೇ ಮರಳುವ ವಾಹನದ ಸ್ಥಳ ನಿಗದಿಪಡಿಸಿ. ಇಳಿದ ಸ್ಥಳದಿಂದ ದೂರ ನಡೆಯಲು ನೀರು ತನ್ನಿ."
+    }
+  },
+  "majali-beach": {
+    "duration": "30–50",
+    "en": {
+      "base": "Majali or Karwar",
+      "terrain": "Village road access and long sandy shore",
+      "tip": "Choose a visible turnaround point on the sand and keep your original access in view on the return."
+    },
+    "kn": {
+      "base": "ಮಾಜಾಳಿ ಅಥವಾ ಕಾರವಾರ",
+      "terrain": "ಊರಿನ ರಸ್ತೆ ಪ್ರವೇಶ ಮತ್ತು ಉದ್ದ ಮರಳುತೀರ",
+      "tip": "ಮರಳಿನಲ್ಲಿ ಕಣ್ಣಿಗೆ ಕಾಣುವ ಹಿಂದಿರುಗುವ ಬಿಂದು ಆಯ್ದುಕೊಂಡು ವಾಪಸ್ ಬರುವಾಗ ಮೂಲ ಪ್ರವೇಶವನ್ನು ಗಮನದಲ್ಲಿಡಿ."
+    }
+  },
+  "kurumgad-island": {
+    "duration": "90–150",
+    "en": {
+      "base": "Karwar",
+      "terrain": "Boat landing and uneven uphill path",
+      "tip": "Agree on the return boat and choose between a shore view and a shrine walk before leaving Karwar."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ",
+      "terrain": "ದೋಣಿ ತಂಗುದಾಣ ಮತ್ತು ಏರುಪೇರಿನ ಏರುದಾರಿ",
+      "tip": "ಕಾರವಾರದಿಂದ ಹೊರಡುವ ಮುನ್ನ ಮರಳುವ ದೋಣಿಯನ್ನು ನಿಗದಿಪಡಿಸಿ. ತೀರದ ನೋಟ ಅಥವಾ ದೇವಾಲಯದ ನಡಿಗೆ ಆಯ್ದುಕೊಳ್ಳಿ."
+    }
+  },
+  "kasarkod-eco-beach": {
+    "duration": "45–75",
+    "en": {
+      "base": "Honnavar",
+      "terrain": "Managed visitor paths and sandy beach",
+      "tip": "Enter through the managed gate for visitor facilities. Read the posted beach flags before approaching the water."
+    },
+    "kn": {
+      "base": "ಹೊನ್ನಾವರ",
+      "terrain": "ನಿರ್ವಹಿತ ಸಂದರ್ಶಕರ ದಾರಿ ಮತ್ತು ಮರಳುತೀರ",
+      "tip": "ಸೌಲಭ್ಯಗಳಿಗಾಗಿ ವ್ಯವಸ್ಥೆ ಇರುವ ದ್ವಾರದಿಂದ ಪ್ರವೇಶಿಸಿ. ನೀರಿನ ಹತ್ತಿರ ಹೋಗುವ ಮೊದಲು ಕಡಲತೀರದ ಧ್ವಜ ಸೂಚನೆಗಳನ್ನು ನೋಡಿ."
+    }
+  },
+  "ins-chapal-museum": {
+    "duration": "30–60",
+    "en": {
+      "base": "Karwar",
+      "terrain": "Street-side approach and vessel steps",
+      "tip": "Allow extra time for boarding steps or view the hull from the public waterfront with anyone avoiding stairs."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ",
+      "terrain": "ರಸ್ತೆ ಕಡೆಯ ಪ್ರವೇಶ ಮತ್ತು ನೌಕೆಯ ಮೆಟ್ಟಿಲುಗಳು",
+      "tip": "ನೌಕೆಗೆ ಹತ್ತುವ ಮೆಟ್ಟಿಲಿಗೆ ಹೆಚ್ಚು ಸಮಯ ಇಡಿ. ಮೆಟ್ಟಿಲು ಬಳಸದವರೊಂದಿಗೆ ಸಾರ್ವಜನಿಕ ತೀರದಿಂದ ನೌಕೆಯ ಹೊರಕವಚ ನೋಡಿ."
+    }
+  },
+  "unchalli-falls": {
+    "duration": "45–75",
+    "en": {
+      "base": "Sirsi or Siddapur",
+      "terrain": "Forest descent with an uphill return",
+      "tip": "Choose the first usable lookout for a shorter outing and keep enough energy for the return climb."
+    },
+    "kn": {
+      "base": "ಶಿರಸಿ ಅಥವಾ ಸಿದ್ದಾಪುರ",
+      "terrain": "ಕಾಡಿನ ಇಳಿಜಾರು ಮತ್ತು ಮರಳುವ ಏರುದಾರಿ",
+      "tip": "ಚಿಕ್ಕ ಭೇಟಿಗೆ ಮೊದಲ ಬಳಕೆಯ ವೀಕ್ಷಣಾ ಸ್ಥಳವನ್ನು ಆಯ್ದು ಹಿಂತಿರುಗಿ ಏರಲು ಶಕ್ತಿ ಉಳಿಸಿಕೊಳ್ಳಿ."
+    }
+  },
+  "sonda-vadiraja-mutt": {
+    "duration": "45–70",
+    "en": {
+      "base": "Sirsi",
+      "terrain": "Monastery courtyard and shrine thresholds",
+      "tip": "Plan the monastery around a published temple session and leave room for worship rather than rushing through the courtyard."
+    },
+    "kn": {
+      "base": "ಶಿರಸಿ",
+      "terrain": "ಮಠದ ಅಂಗಳ ಮತ್ತು ಸನ್ನಿಧಿಯ ಹೊಸ್ತಿಲುಗಳು",
+      "tip": "ಪ್ರಕಟಿಸಿದ ದೇವಾಲಯದ ಸಮಯಕ್ಕೆ ಮಠದ ಭೇಟಿಯನ್ನು ಹೊಂದಿಸಿ. ಅಂಗಳದಲ್ಲಿ ಆತುರಪಡದೆ ಪೂಜೆಗೆ ಜಾಗ ಬಿಡಿ."
+    }
+  },
+  "madhukeshwara-temple": {
+    "duration": "40–65",
+    "en": {
+      "base": "Banavasi or Sirsi",
+      "terrain": "Stone thresholds and temple courtyards",
+      "tip": "Give the Nandi and pillar halls their own time. Walk slowly over the stone thresholds if bringing older visitors."
+    },
+    "kn": {
+      "base": "ಬನವಾಸಿ ಅಥವಾ ಶಿರಸಿ",
+      "terrain": "ಕಲ್ಲಿನ ಹೊಸ್ತಿಲುಗಳು ಮತ್ತು ದೇವಾಲಯದ ಅಂಗಳಗಳು",
+      "tip": "ನಂದಿ ಮತ್ತು ಕಂಬದ ಮಂಟಪಗಳಿಗೆ ಸಮಯ ಕೊಡಿ. ಹಿರಿಯರೊಂದಿಗೆ ಕಲ್ಲಿನ ಹೊಸ್ತಿಲುಗಳನ್ನು ನಿಧಾನವಾಗಿ ದಾಟಿ."
+    }
+  },
+  "dandeli-crocodile-park": {
+    "duration": "60–120",
+    "en": {
+      "base": "Dandeli",
+      "terrain": "Rail-side viewing platform above the Kali River",
+      "tip": "Scan exposed riverbanks in the morning and allow quiet time at the viewing platform."
+    },
+    "kn": {
+      "base": "ದಾಂಡೇಲಿ",
+      "terrain": "ಕಾಳಿ ನದಿಯ ಮೇಲಿನ ತಡೆಗೋಡೆಯ ವೀಕ್ಷಣಾ ವೇದಿಕೆ",
+      "tip": "ಬೆಳಿಗ್ಗೆ ಹೊರಗೆ ಕಾಣುವ ನದಿದಡಗಳನ್ನು ಗಮನಿಸಿ. ವೀಕ್ಷಣಾ ವೇದಿಕೆಯಲ್ಲಿ ನಿಶ್ಶಬ್ದವಾಗಿ ಸ್ವಲ್ಪ ಸಮಯ ಕಳೆಯಿರಿ."
+    }
+  },
+  "gogarbha-shiva-cave": {
+    "duration": "20–40",
+    "en": {
+      "base": "Gokarna",
+      "terrain": "Uneven footpath and narrow shaded opening",
+      "tip": "View the entrance from outside for a short stop. Carry a small torch for footing if entering permitted sections and avoid flash."
+    },
+    "kn": {
+      "base": "ಗೋಕರ್ಣ",
+      "terrain": "ಏರುಪೇರಿನ ಕಾಲುದಾರಿ ಮತ್ತು ನೆರಳಿನ ಕಿರಿದಾದ ಪ್ರವೇಶ",
+      "tip": "ಚಿಕ್ಕ ಭೇಟಿಗೆ ಪ್ರವೇಶವನ್ನು ಹೊರಗಿನಿಂದ ನೋಡಿ. ಅನುಮತಿ ಇರುವ ಭಾಗಕ್ಕೆ ಹೋದರೆ ಕಾಲಿಡುವ ಜಾಗ ನೋಡಲು ಸಣ್ಣ ಟಾರ್ಚ್ ಬಳಸಿ, ಫ್ಲ್ಯಾಶ್ ತಪ್ಪಿಸಿ."
+    }
+  },
+  "attiveri-bird-sanctuary": {
+    "duration": "60–90",
+    "en": {
+      "base": "Mundgod",
+      "terrain": "Reservoir viewing areas and uneven banks",
+      "tip": "Spend the first part of your visit at one quiet viewpoint. Bring binoculars so there is no need to approach the birds."
+    },
+    "kn": {
+      "base": "ಮುಂಡಗೋಡ",
+      "terrain": "ಜಲಾಶಯದ ವೀಕ್ಷಣಾ ಸ್ಥಳಗಳು ಮತ್ತು ಏರುಪೇರಿನ ದಡ",
+      "tip": "ಭೇಟಿಯ ಮೊದಲ ಭಾಗವನ್ನು ಒಂದು ಶಾಂತ ವೀಕ್ಷಣಾ ಸ್ಥಳದಲ್ಲಿ ಕಳೆಯಿರಿ. ಹಕ್ಕಿಗಳ ಹತ್ತಿರ ಹೋಗುವ ಅಗತ್ಯವಿಲ್ಲದಂತೆ ದುರ್ಬೀನು ತನ್ನಿ."
+    }
+  },
+  "idagunji-temple": {
+    "duration": "30–60",
+    "en": {
+      "base": "Honnavar",
+      "terrain": "Temple forecourt and darshan queue",
+      "tip": "Time the road transfer for a darshan session and save a pickup point near the village approach."
+    },
+    "kn": {
+      "base": "ಹೊನ್ನಾವರ",
+      "terrain": "ದೇವಾಲಯದ ಮುಂಭಾಗ ಮತ್ತು ದರ್ಶನದ ಸರದಿ",
+      "tip": "ರಸ್ತೆ ಪ್ರಯಾಣವನ್ನು ದರ್ಶನದ ಅವಧಿಗೆ ಹೊಂದಿಸಿ, ಊರಿನ ಪ್ರವೇಶದ ಬಳಿ ಮರಳುವ ವಾಹನದ ಸ್ಥಳವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ."
+    }
+  },
+  "sadashivgad-fort": {
+    "duration": "25–45",
+    "en": {
+      "base": "Karwar",
+      "terrain": "Hill road and uneven fort remains",
+      "tip": "Use the hill approach for a short estuary view. Stay on the public route around the surviving structures."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ",
+      "terrain": "ಗುಡ್ಡದ ರಸ್ತೆ ಮತ್ತು ಏರುಪೇರಿನ ಕೋಟೆಯ ಅವಶೇಷಗಳು",
+      "tip": "ನದೀಮುಖದ ಚಿಕ್ಕ ನೋಟಕ್ಕೆ ಗುಡ್ಡದ ದಾರಿ ಬಳಸಿ. ಉಳಿದ ಕಟ್ಟಡಗಳ ಸುತ್ತ ಸಾರ್ವಜನಿಕ ದಾರಿಯಲ್ಲೇ ಇರಿ."
+    }
+  },
+  "oyster-rock-lighthouse": {
+    "duration": "90–150",
+    "en": {
+      "base": "Karwar",
+      "terrain": "Sea crossing, rock landing and uphill approach",
+      "tip": "Keep the boat pickup and lighthouse admission separate. Plan an offshore view if you do not intend to land."
+    },
+    "kn": {
+      "base": "ಕಾರವಾರ",
+      "terrain": "ಸಮುದ್ರ ದಾಟುವಿಕೆ, ಬಂಡೆಯ ತಂಗುದಾಣ ಮತ್ತು ಏರುದಾರಿ",
+      "tip": "ದೋಣಿಯ ವ್ಯವಸ್ಥೆ ಮತ್ತು ದೀಪಸ್ತಂಭದ ಪ್ರವೇಶವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಮಾಡಿ. ಇಳಿಯದಿದ್ದರೆ ಸಮುದ್ರದಿಂದಲೇ ನೋಡುವ ವಿಹಾರ ಯೋಜಿಸಿ."
+    }
+  },
+  "sahasralinga": {
+    "duration": "25–45",
+    "en": {
+      "base": "Sirsi",
+      "terrain": "Uneven riverbank with carved rocks in the channel",
+      "tip": "Use the stable bank for the carvings. Turn back at the bank if water covers the lower views."
+    },
+    "kn": {
+      "base": "ಶಿರಸಿ",
+      "terrain": "ಏರುಪೇರಿನ ನದಿದಡ ಮತ್ತು ಹರಿವಿನಲ್ಲಿರುವ ಕೆತ್ತಿದ ಬಂಡೆಗಳು",
+      "tip": "ಕೆತ್ತನೆಗಳನ್ನು ಗಟ್ಟಿ ದಡದಿಂದ ನೋಡಿ. ಕೆಳಗಿನ ನೋಟವನ್ನು ನೀರು ಮುಚ್ಚಿದ್ದರೆ ದಡದಿಂದಲೇ ಹಿಂದಿರುಗಿ."
+    }
+  },
+  "sirsi-marikamba-temple": {
+    "duration": "35–60",
+    "en": {
+      "base": "Sirsi",
+      "terrain": "Town streets, temple forecourt and darshan queue",
+      "tip": "Look at the painted façade first. Add queue time separately on a festival visit."
+    },
+    "kn": {
+      "base": "ಶಿರಸಿ",
+      "terrain": "ನಗರದ ಬೀದಿಗಳು, ಅಂಗಳ ಮತ್ತು ದರ್ಶನದ ಸರದಿ",
+      "tip": "ಮೊದಲು ಚಿತ್ರಗಳಿರುವ ಮುಂಭಾಗ ನೋಡಿ. ಹಬ್ಬದ ಭೇಟಿಗೆ ಸರದಿಯ ಸಮಯವನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಸೇರಿಸಿ."
+    }
+  },
+  "aghanashini-estuary": {
+    "duration": "30–60",
+    "en": {
+      "base": "Kumta or Gokarna",
+      "terrain": "Tidal banks and public shore approaches",
+      "tip": "Pick one bank for a short visit. Put extra time in the plan only if you are using both landings."
+    },
+    "kn": {
+      "base": "ಕುಮಟಾ ಅಥವಾ ಗೋಕರ್ಣ",
+      "terrain": "ಉಬ್ಬರವಿಳಿತದ ದಡಗಳು ಮತ್ತು ಸಾರ್ವಜನಿಕ ತೀರದ ದಾರಿಗಳು",
+      "tip": "ಚಿಕ್ಕ ಭೇಟಿಗೆ ಒಂದು ದಡ ಆಯ್ದುಕೊಳ್ಳಿ. ಎರಡೂ ದೋಣಿಕಟ್ಟೆ ಬಳಸುವುದಾದರೆ ಹೆಚ್ಚುವರಿ ಸಮಯ ಇಡಿ."
+    }
+  },
+  "tadri-port": {
+    "duration": "20–35",
+    "en": {
+      "base": "Gokarna",
+      "terrain": "Working harbour road and passenger landing",
+      "tip": "Look at the moored vessels from the public road. Keep equipment clear of unloading routes."
+    },
+    "kn": {
+      "base": "ಗೋಕರ್ಣ",
+      "terrain": "ಕಾರ್ಯನಿರತ ಬಂದರು ರಸ್ತೆ ಮತ್ತು ಪ್ರಯಾಣಿಕರ ದೋಣಿಕಟ್ಟೆ",
+      "tip": "ಸಾರ್ವಜನಿಕ ರಸ್ತೆಯಿಂದ ನಿಲ್ಲಿಸಿರುವ ದೋಣಿಗಳನ್ನು ನೋಡಿ. ಸಾಮಾನುಗಳನ್ನು ಮೀನು ಇಳಿಸುವ ದಾರಿಯಿಂದ ದೂರವಿಡಿ."
+    }
+  },
+  "nirvana-beach": {
+    "duration": "45–65",
+    "en": {
+      "base": "Kumta or Kagal",
+      "terrain": "Sandy approach and exposed headland edges",
+      "tip": "Save the Kagal access on your phone before walking. Turn at the halfway point of your time on the beach."
+    },
+    "kn": {
+      "base": "ಕುಮಟಾ ಅಥವಾ ಕಾಗಲ್",
+      "terrain": "ಮರಳಿನ ದಾರಿ ಮತ್ತು ತೆರೆದ ಭೂಶಿರದ ಅಂಚುಗಳು",
+      "tip": "ನಡೆಯುವ ಮೊದಲು ಕಾಗಲ್ ಪ್ರವೇಶವನ್ನು ಮೊಬೈಲ್‌ನಲ್ಲಿ ಉಳಿಸಿಕೊಳ್ಳಿ. ಕಡಲತೀರಕ್ಕೆ ಇಟ್ಟ ಸಮಯದ ಅರ್ಧ ಮುಗಿದಾಗ ಹಿಂದಿರುಗಿ."
+    }
+  }
+}
