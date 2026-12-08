@@ -1,30 +1,42 @@
 ---
 import Logo from './Logo.astro';
 import { sourceLinks } from '../data/place';
+interface Props { lang?: 'en' | 'kn' }
+const isEn = Astro.props.lang === 'en';
 ---
 <footer class="mt-24 bg-ocean-900 text-ocean-50">
   <div class="shell grid gap-10 py-14 lg:grid-cols-[1.15fr_.85fr]">
     <div>
       <Logo light />
       <div class="mt-6 max-w-3xl space-y-3 text-sm leading-7 text-ocean-100/90">
+        {isEn ? (
+          <>
+            <p>This independent, nonprofit visitor guide is unaffiliated with government, religious bodies or official organisations.</p>
+            <p>See the <a class="underline hover:text-white" href={sourceLinks.district} rel="noreferrer">Uttara Kannada district guide</a> for the place, temple tradition and nearby beaches. The Main Beach Google Maps rating and listed hours were consulted on 22 October 2026. Check local notices for facilities, charges and swimming conditions.</p>
+            <p>Image rights belong to the original photographers. See the source or credit beside each photograph.</p>
+          </>
+        ) : (
+          <>
         <p>ಈ ತಾಣವು ಸ್ವತಂತ್ರ, ಲಾಭರಹಿತ ಪ್ರವಾಸಿ ಮಾಹಿತಿ ಮಾರ್ಗದರ್ಶಿ ಯೋಜನೆ. ಇದು ಯಾವುದೇ ಸರ್ಕಾರಿ ಸಂಸ್ಥೆ, ಧಾರ್ಮಿಕ ಸಂಸ್ಥೆ ಅಥವಾ ಅಧಿಕೃತ ಸಂಘಟನೆಯ ಅಂಗವಲ್ಲ.</p>
         <p>ಸ್ಥಳದ ಗುರುತು, ದೇವಾಲಯದ ಪರಂಪರೆ ಮತ್ತು ಸಮೀಪದ ಕಡಲತೀರಗಳಿಗೆ <a class="underline hover:text-white" href={sourceLinks.district} rel="noreferrer">ಉತ್ತರ ಕನ್ನಡ ಜಿಲ್ಲಾ ಮೂಲ</a> ನೋಡಿ. Google Maps ಮೌಲ್ಯಮಾಪನ ಮತ್ತು ಪಟ್ಟಿಯ ಸಮಯವನ್ನು 22 ಅಕ್ಟೋಬರ್ 2026 ರಂದು ಪರಿಶೀಲಿಸಲಾಗಿದೆ. ಪ್ರಸ್ತುತ ಸೌಲಭ್ಯ, ಪ್ರವೇಶ ಶುಲ್ಕ ಅಥವಾ ಈಜಿನ ಸುರಕ್ಷತೆಯ ಖಾತರಿ ಇಲ್ಲ.</p>
         <p>ಚಿತ್ರಗಳ ಮಾಲೀಕತ್ವ ಮತ್ತು ಕೃತಿಸ್ವಾಮ್ಯ ಮೂಲ ಛಾಯಾಗ್ರಾಹಕರಿಗೇ ಸೇರಿವೆ; ಪ್ರತಿಯೊಂದು ಚಿತ್ರದ ಪರವಾನಗಿ ಮತ್ತು ಕೃತಜ್ಞತೆ ಸಂಬಂಧಿತ ಚಿತ್ರದ ಬಳಿ ನೀಡಲಾಗಿದೆ.</p>
+          </>
+        )}
       </div>
     </div>
     <div class="lg:justify-self-end">
-      <p class="text-sm font-extrabold text-white">ಕಾನೂನು ಮತ್ತು ಆಯ್ಕೆಗಳು</p>
+      <p class="text-sm font-extrabold text-white">{isEn ? 'Legal and preferences' : 'ಕಾನೂನು ಮತ್ತು ಆಯ್ಕೆಗಳು'}</p>
       <div class="mt-4 flex flex-col gap-3 text-sm text-ocean-100">
-        <a class="hover:text-white hover:underline" href="/privacy/">ಗೌಪ್ಯತಾ ನೀತಿ</a>
-        <a class="hover:text-white hover:underline" href="/terms/">ಸೇವಾ ನಿಯಮಗಳು</a>
-        <a class="hover:text-white hover:underline" href="/cookies/">ಕುಕೀ ಆಯ್ಕೆಗಳು</a>
+        <a class="hover:text-white hover:underline" href="/privacy/">{isEn ? 'Privacy policy' : 'ಗೌಪ್ಯತಾ ನೀತಿ'}</a>
+        <a class="hover:text-white hover:underline" href="/terms/">{isEn ? 'Terms of service' : 'ಸೇವಾ ನಿಯಮಗಳು'}</a>
+        <a class="hover:text-white hover:underline" href="/cookies/">{isEn ? 'Cookie preferences' : 'ಕುಕೀ ಆಯ್ಕೆಗಳು'}</a>
       </div>
     </div>
   </div>
   <div class="border-t border-white/10">
     <div class="shell flex flex-col gap-2 py-6 text-xs leading-6 text-ocean-100/75 sm:flex-row sm:items-center sm:justify-between">
-      <p>© 2026 ಮೂಲ ಪಠ್ಯ ಮತ್ತು ವಿನ್ಯಾಸ: ಗೋಕರ್ಣ ಕರಾವಳಿ ಮಾರ್ಗದರ್ಶಿ. ಚಿತ್ರಗಳಿಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಸೂಚಿಸಿದ ಪರವಾನಗಿ ಅನ್ವಯಿಸುತ್ತದೆ.</p>
-      <p>ಅಧಿಕೃತವಲ್ಲದ, ಲಾಭರಹಿತ ಮಾಹಿತಿ ಯೋಜನೆ.</p>
+      <p>{isEn ? '© 2026 Gokarna coastal guide, original text and design. Individual image credits apply.' : '© 2026 ಮೂಲ ಪಠ್ಯ ಮತ್ತು ವಿನ್ಯಾಸ: ಗೋಕರ್ಣ ಕರಾವಳಿ ಮಾರ್ಗದರ್ಶಿ. ಚಿತ್ರಗಳಿಗೆ ಪ್ರತ್ಯೇಕವಾಗಿ ಸೂಚಿಸಿದ ಪರವಾನಗಿ ಅನ್ವಯಿಸುತ್ತದೆ.'}</p>
+      <p>{isEn ? 'Independent, nonprofit visitor guide.' : 'ಅಧಿಕೃತವಲ್ಲದ, ಲಾಭರಹಿತ ಮಾಹಿತಿ ಯೋಜನೆ.'}</p>
     </div>
   </div>
 </footer>

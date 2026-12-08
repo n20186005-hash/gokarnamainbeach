@@ -15,7 +15,10 @@ const beachTopics = [
   'paradise-beach',
   'gokarna-beach-trek',
   'beach-hopping-without-trekking',
-].map((s) => ({ slug: s, title: TOPICS[s].title }));
+].flatMap((slug) => {
+  const topic = TOPICS[slug];
+  return topic ? [{ slug, title: topic.title }] : [];
+});
 
 const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefined)];
 ---
@@ -89,6 +92,7 @@ const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefine
 
     <div class="mt-10 flex flex-wrap gap-3">
       <a href="/en/" class="rounded-full bg-ocean-900 px-5 py-3 text-sm font-extrabold text-white no-underline hover:bg-ocean-700">Back to guide</a>
+      <a href="/en/nearby/" class="rounded-full border border-ocean-900/15 px-5 py-3 text-sm font-bold text-ocean-900 no-underline hover:bg-ocean-50">More places and day trips</a>
       <a href="/en/getting-there/" class="rounded-full border border-ocean-900/15 px-5 py-3 text-sm font-bold text-ocean-900 no-underline hover:bg-ocean-50">How to get there</a>
       <a href="/en/things-to-do/" class="rounded-full border border-ocean-900/15 px-5 py-3 text-sm font-bold text-ocean-900 no-underline hover:bg-ocean-50">Things to do</a>
     </div>

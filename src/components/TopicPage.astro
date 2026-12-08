@@ -1,13 +1,18 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { TOPICS, GROUP_LABELS, getTopic, type Topic } from '../data/topics';
+import { GROUP_LABELS, getTopic, type Topic } from '../data/topics';
 import { topicBreadcrumb, topicWebPage, topicFaqSchema } from '../lib/topic-schema';
 import { place, sourceLinks } from '../data/place';
+import { placeVisits, reviewDate } from '../data/place-visits';
+import { placeMap } from '../data/nearby';
 
 interface Props {
   topic: Topic;
 }
 const { topic } = Astro.props;
+const visit = placeVisits[topic.slug];
+const map = visit && placeMap(visit.name, visit.area, 'en');
+const isNearbyTopic = ['main-beach-vs-kudle', 'main-beach-vs-om'].includes(topic.slug);
 const site = Astro.site ? Astro.site.toString() : undefined;
 
 // Related entries that point to an existing standalone page rather than a topic
@@ -53,7 +58,11 @@ const jsonLd = [
         <h1 class="text-4xl font-black leading-[1.1] tracking-[-.03em] sm:text-5xl lg:text-6xl">{topic.h1}</h1>
         <p class="mt-5 max-w-2xl text-lg leading-8 text-white/90">{topic.lead}</p>
         <div class="mt-7 flex flex-wrap gap-3 text-sm font-bold">
-          <span class="pill rounded-full px-4 py-2.5">Google Maps: {place.rating} · {place.ratingCount.toLocaleString('en-US')} reviews · {place.checked}</span>
+          {visit?.review ? (
+            <a class="pill rounded-full px-4 py-2.5" href={visit.review.url}>Google rating: {visit.review.score} · {visit.review.count.toLocaleString('en-IN')} reviews · consulted {reviewDate}</a>
+          ) : !visit && !isNearbyTopic && (
+            <span class="pill rounded-full px-4 py-2.5">Gokarna Main Beach on Google Maps: {place.rating} · {place.ratingCount.toLocaleString('en-US')} reviews · {place.checked}</span>
+          )}
           <span class="pill rounded-full px-4 py-2.5">Updated {topic.updated}</span>
         </div>
       </div>
@@ -66,6 +75,20 @@ const jsonLd = [
     <div class="space-y-5 text-base leading-8 text-slate-600">
       {topic.intro.map((p) => <p>{p}</p>)}
     </div>
+
+    {visit && (
+      <section class="card mt-10 p-6">
+        <h2 class="text-xl font-black text-ocean-900">Visiting {visit.name}</h2>
+        <dl class="mt-3 space-y-3 text-sm leading-7">
+          <div><dt class="font-bold">Location</dt><dd>{visit.area}</dd></div>
+          {visit.hours && <div><dt class="font-bold">Opening hours</dt><dd>{visit.hours}</dd></div>}
+          {visit.management && <div><dt class="font-bold">Management</dt><dd><a class="underline" href={visit.management.url}>{visit.management.name}</a></dd></div>}
+          <div><dt class="font-bold">Getting there</dt><dd>{visit.arrival}</dd></div>
+        </dl>
+        <a class="mt-4 inline-block font-bold text-ocean-700 underline" href={map}>Find {visit.name} on Google Maps</a>
+      </section>
+    )}
+    <a class="mt-6 inline-block font-bold text-ocean-700 underline" href="/en/nearby/">Explore nearby places and day trips</a>
 
     <div class="mt-12 space-y-12">
       {topic.sections.map((s) => (

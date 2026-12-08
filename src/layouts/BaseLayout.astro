@@ -80,6 +80,6 @@ const ogLocale = lang === 'en' ? 'en_IN' : 'kn_IN';
     <a class="skip-link" href="#ಮುಖ್ಯವಿಷಯ">{lang === 'en' ? 'Skip to main content' : 'ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ'}</a>
     <Header />
     <main id="ಮುಖ್ಯವಿಷಯ"><slot /></main>
-    <Footer />
+    <Footer lang={lang} />
   </body>
 </html>

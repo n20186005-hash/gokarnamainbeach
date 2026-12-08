@@ -1,0 +1,30 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { nearbyAlternates, nearbyLabels, nearbyPath, nearbyPlaces } from '../data/nearby';
+import type { Language } from '../data/nearby';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const labels = nearbyLabels[lang];
+---
+<BaseLayout lang={lang} title={labels.title} description={labels.description} alternates={nearbyAlternates()}>
+  <div class="shell py-14 md:py-20">
+    <a href={nearbyPath(lang === 'en' ? 'kn' : 'en')} lang={lang === 'en' ? 'kn' : 'en'} class="text-sm font-bold text-ocean-700">{labels.language}</a>
+    <h1 class="section-title mt-4">{labels.title}</h1>
+    <p class="lead mt-5 max-w-3xl">{labels.description}</p>
+    {Object.entries(labels.groups).map(([group, heading]) => (
+      <section class="mt-12">
+        <h2 class="text-2xl font-black text-ocean-900">{heading}</h2>
+        <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          {nearbyPlaces.filter((place) => place.group === group).map((place) => (
+            <a href={nearbyPath(lang, place.slug)} class="card block p-5 no-underline hover:shadow-md">
+              <h3 class="font-extrabold text-ocean-900">{place[lang].name}</h3>
+              <p class="mt-1 text-sm text-slate-600">{place[lang].area}</p>
+              <p class="mt-2 text-sm leading-6 text-slate-700">{place[lang].description}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

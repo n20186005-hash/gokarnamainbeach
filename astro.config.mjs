@@ -9,7 +9,7 @@ const SITE = 'https://gokarnamainbeach.com';
 export default defineConfig({
   site: SITE || undefined,
   output: 'server',
-  adapter: cloudflare(),
+  adapter: cloudflare({ prerenderEnvironment: 'node' }),
   integrations: SITE ? [sitemap({ filter: (page) => !/\/(?:cookies|privacy|terms|404)\/?$/.test(new URL(page).pathname) })] : [],
   vite: {
     plugins: [tailwindcss()],

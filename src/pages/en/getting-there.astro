@@ -15,7 +15,10 @@ const arrivalTopics = [
   'nearest-airports',
   'from-goa',
   'best-time-to-visit',
-].map((s) => ({ slug: s, title: TOPICS[s].title }));
+].flatMap((slug) => {
+  const topic = TOPICS[slug];
+  return topic ? [{ slug, title: topic.title }] : [];
+});
 
 const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefined)];
 ---
