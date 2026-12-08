@@ -1,0 +1,45 @@
+---
+import LegalLayout from '../../layouts/LegalLayout.astro';
+export const prerender = true;
+---
+<LegalLayout lang="en" slug="cookies" title="Cookie preferences | Gokarna Coastal Guide" description="Manage necessary storage, analytics and cookie preferences for the Gokarna Coastal Guide.">
+  <p class="eyebrow">Cookie preferences</p>
+  <h1 class="mt-3 text-4xl font-black tracking-tight text-ocean-900">Choose how optional data is used</h1>
+  <p class="mt-4 text-sm font-bold text-slate-500">Last updated 22 October 2026</p>
+  <p class="mt-7">This site uses the minimum local storage needed to work. Analytics activates only with your explicit permission. Your saved choices stay in your browser.</p>
+  <div class="mt-8 space-y-4" data-cookie-panel>
+    <div class="rounded-2xl border border-ocean-900/10 bg-sand-50 p-5">
+      <div class="flex items-start justify-between gap-5">
+        <div><h2 class="!m-0 !text-lg">Necessary storage</h2><p class="mt-2 text-sm">Needed for basic functions and to remember your cookie choice. It cannot be disabled here.</p></div>
+        <label class="inline-flex items-center gap-2 text-sm font-bold"><input type="checkbox" checked disabled class="h-5 w-5" /> Always active</label>
+      </div>
+    </div>
+    <div class="rounded-2xl border border-ocean-900/10 bg-white p-5">
+      <div class="flex items-start justify-between gap-5">
+        <div><h2 class="!m-0 !text-lg">Analytics cookies</h2><p class="mt-2 text-sm">Google Analytics may process usage and technical device information. Complete anonymity is not guaranteed.</p><h3 class="!mt-4">Google Analytics 4</h3><p class="mt-1 text-sm">The analytics script loads only when permission can be read and confirmed from storage.</p></div>
+        <label class="inline-flex shrink-0 items-center gap-2 text-sm font-bold"><input id="analytics" type="checkbox" class="h-5 w-5 accent-ocean-700" /> Enable</label>
+      </div>
+    </div>
+    <div class="rounded-2xl border border-ocean-900/10 bg-white p-5">
+      <div class="flex items-start justify-between gap-5">
+        <div><h2 class="!m-0 !text-lg">Preference storage</h2><p class="mt-2 text-sm">There is currently no separate preference-storage feature. This option is disabled.</p></div>
+        <label class="inline-flex shrink-0 items-center gap-2 text-sm font-bold"><input id="preferences" type="checkbox" disabled class="h-5 w-5 accent-ocean-700" /> Disabled</label>
+      </div>
+    </div>
+    <div class="rounded-2xl border border-ocean-900/10 bg-white p-5 opacity-75">
+      <div class="flex items-start justify-between gap-5">
+        <div><h2 class="!m-0 !text-lg">Marketing cookies</h2><p class="mt-2 text-sm">These can be used for personalised advertising or campaign measurement. This nonprofit site does not currently use them.</p></div>
+        <label class="inline-flex shrink-0 items-center gap-2 text-sm font-bold"><input type="checkbox" disabled class="h-5 w-5" /> Disabled</label>
+      </div>
+    </div>
+    <div class="flex flex-wrap gap-3 pt-3">
+      <button type="button" data-save class="rounded-full bg-ocean-900 px-6 py-3 text-sm font-extrabold text-white hover:bg-ocean-700">Save preferences</button>
+      <button id="reject-all" type="button" data-reject class="rounded-full border border-ocean-900/20 bg-white px-6 py-3 text-sm font-extrabold text-ocean-900 hover:bg-ocean-50">Reject all optional cookies</button>
+    </div>
+    <p id="cookie-status" data-status class="min-h-6 text-sm font-bold text-ocean-700" aria-live="polite"></p>
+  </div>
+  <h2>Managing permission</h2>
+  <p>Return here to change your choice at any time. Refusal disables Google Analytics immediately in this tab. Requests already submitted cannot be recalled. If saving fails, the status message explains what was kept. Use your browser’s site data controls to remove previously stored third-party cookies.</p>
+  <h2>Embedded maps</h2>
+  <p>The homepage Google Maps embed makes its own technical requests. This analytics choice does not block them or control Cloudflare delivery, security or separate Cloudflare Web Analytics and Browser Insights measurements. See the <a href="/en/privacy/">privacy policy</a>.</p>
+</LegalLayout>

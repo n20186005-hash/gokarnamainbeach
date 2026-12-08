@@ -38,6 +38,8 @@
     window.gtag('js',new Date());window.gtag('config',ID,{allow_google_signals:false,allow_ad_personalization_signals:false});
   }
   const checkbox=document.getElementById('analytics'),status=document.getElementById('cookie-status');
+  const english=document.documentElement.lang === 'en';
+  const local=(en,kn)=>english?en:kn;
   let retainedDenial=false,effective=false;
   function refresh(){effective=read()?.analytics===true;apply(effective);if(checkbox)checkbox.checked=effective;}
   function save(analytics){
@@ -67,9 +69,9 @@
   function choose(value){
     const stored=save(value);
     if(status)status.textContent=stored
-      ?effective?'ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Google Analytics ಸಕ್ರಿಯವಾಗಿದೆ.':value?'ಆಯ್ಕೆ ಬರೆಯಲಾಗಿದೆ, ಆದರೆ ಸಂಗ್ರಹವನ್ನು ದೃಢಪಡಿಸಲಾಗಲಿಲ್ಲ. ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ.':'ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Google Analytics ನಿರಾಕರಿಸಲಾಗಿದೆ.'
-      :retainedDenial?'ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ; ಇದೇ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪುಟ ಬದಲಿಸಿದರೂ ಅಥವಾ ಮರುಲೋಡ್ ಮಾಡಿದರೂ ನಿರಾಕರಣೆ ಉಳಿಯುತ್ತದೆ. ಶಾಶ್ವತ ಆಯ್ಕೆ ಉಳಿಸಲಾಗಲಿಲ್ಲ; ಇತರ ಟ್ಯಾಬ್‌ಗಳಲ್ಲಿ ಸಂಗ್ರಹಿತ ಅನುಮತಿ ಇರಬಹುದು. ಸಂಗ್ರಹಿತ ಅನುಮತಿ ತೆಗೆದುಹಾಕಲು ಬ್ರೌಸರ್‌ನ ತಾಣದ ದತ್ತಾಂಶವನ್ನು ಅಳಿಸಿ.'
-      :'ಈ ಪುಟದಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ. ಪುಟ ಬದಲಿಸುವಾಗ ಅಥವಾ ಮರುಲೋಡ್ ಮಾಡುವಾಗ ನಿರಾಕರಣೆ ಉಳಿಯುವ ಖಾತರಿಯಿಲ್ಲ. ಸಂಗ್ರಹಿತ ಅನುಮತಿ ತೆಗೆದುಹಾಕಲು ಬ್ರೌಸರ್‌ನ ತಾಣದ ದತ್ತಾಂಶವನ್ನು ಅಳಿಸಿ.';
+      ?effective?local('Google Analytics is enabled in this browser.','ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Google Analytics ಸಕ್ರಿಯವಾಗಿದೆ.'):value?local('Your choice was written, but storage could not be confirmed. Google Analytics is disabled in this tab.','ಆಯ್ಕೆ ಬರೆಯಲಾಗಿದೆ, ಆದರೆ ಸಂಗ್ರಹವನ್ನು ದೃಢಪಡಿಸಲಾಗಲಿಲ್ಲ. ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ.'):local('Google Analytics has been declined in this browser.','ಈ ಬ್ರೌಸರ್‌ನಲ್ಲಿ Google Analytics ನಿರಾಕರಿಸಲಾಗಿದೆ.')
+      :retainedDenial?local('Google Analytics is disabled in this tab, including after navigating or reloading here. Your lasting preference could not be saved. Other tabs may still have a stored grant. Clear this site’s browser data to remove it.','ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ; ಇದೇ ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಪುಟ ಬದಲಿಸಿದರೂ ಅಥವಾ ಮರುಲೋಡ್ ಮಾಡಿದರೂ ನಿರಾಕರಣೆ ಉಳಿಯುತ್ತದೆ. ಶಾಶ್ವತ ಆಯ್ಕೆ ಉಳಿಸಲಾಗಲಿಲ್ಲ; ಇತರ ಟ್ಯಾಬ್‌ಗಳಲ್ಲಿ ಸಂಗ್ರಹಿತ ಅನುಮತಿ ಇರಬಹುದು. ಸಂಗ್ರಹಿತ ಅನುಮತಿ ತೆಗೆದುಹಾಕಲು ಬ್ರೌಸರ್‌ನ ತಾಣದ ದತ್ತಾಂಶವನ್ನು ಅಳಿಸಿ.')
+      :local('Google Analytics is disabled on this page. The refusal may not survive navigation or reloading. Clear this site’s browser data to remove any stored grant.','ಈ ಪುಟದಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ. ಪುಟ ಬದಲಿಸುವಾಗ ಅಥವಾ ಮರುಲೋಡ್ ಮಾಡುವಾಗ ನಿರಾಕರಣೆ ಉಳಿಯುವ ಖಾತರಿಯಿಲ್ಲ. ಸಂಗ್ರಹಿತ ಅನುಮತಿ ತೆಗೆದುಹಾಕಲು ಬ್ರೌಸರ್‌ನ ತಾಣದ ದತ್ತಾಂಶವನ್ನು ಅಳಿಸಿ.');
   }
   document.querySelector('[data-save]')?.addEventListener('click',()=>choose(checkbox?.checked===true));
   document.getElementById('reject-all')?.addEventListener('click',()=>choose(false));
@@ -78,6 +80,6 @@
     let grant=false;try{grant=JSON.parse(event.newValue||'null')?.analytics===true;}catch{}
     if(!grant)markDeny();
     refresh();
-    if(status)status.textContent=effective?'ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ಸಕ್ರಿಯವಾಗಿದೆ.':grant?'ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ಇನ್ನೂ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ. ಅನುಮತಿಸಲು ಇಲ್ಲಿ ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಉಳಿಸಿ.':'ಮತ್ತೊಂದು ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಆಯ್ಕೆ ಬದಲಾಗಿರುವುದರಿಂದ ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ.';
+    if(status)status.textContent=effective?local('Google Analytics is enabled in this tab.','ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ಸಕ್ರಿಯವಾಗಿದೆ.'):grant?local('Google Analytics is still disabled in this tab. To enable it, save your preference here.','ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ಇನ್ನೂ ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ. ಅನುಮತಿಸಲು ಇಲ್ಲಿ ನಿಮ್ಮ ಆಯ್ಕೆಯನ್ನು ಉಳಿಸಿ.'):local('Google Analytics is disabled in this tab because your choice changed in another tab.','ಮತ್ತೊಂದು ಟ್ಯಾಬ್‌ನಲ್ಲಿ ಆಯ್ಕೆ ಬದಲಾಗಿರುವುದರಿಂದ ಈ ಟ್ಯಾಬ್‌ನಲ್ಲಿ Google Analytics ನಿಷ್ಕ್ರಿಯವಾಗಿದೆ.');
   });
 })();

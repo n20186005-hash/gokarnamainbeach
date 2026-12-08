@@ -1,7 +1,7 @@
 // Gokarna Main Beach guide — minimal PWA service worker.
 // Network-first for navigations (SSR pages stay fresh), cache-first for static assets.
 const CACHE = 'gokarna-v2';
-const OFFLINE_FALLBACK = '/';
+const offlineHome = (path) => /^\/en(?:\/|$)/.test(path) ? '/en/' : '/';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
@@ -31,7 +31,7 @@ self.addEventListener('fetch', (event) => {
         return fresh;
       } catch (_) {
         const cached = await caches.match(req);
-        return cached || (await caches.match(OFFLINE_FALLBACK)) || Response.error();
+        return cached || (await caches.match(offlineHome(url.pathname))) || Response.error();
       }
     })());
     return;

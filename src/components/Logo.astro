@@ -1,11 +1,13 @@
 ---
 interface Props {
+  lang?: 'kn' | 'en';
   compact?: boolean;
   light?: boolean;
 }
-const { compact = false, light = false } = Astro.props;
+const { compact = false, light = false, lang = 'kn' } = Astro.props;
+const isEn = lang === 'en';
 ---
-<a href="/" class="inline-flex items-center gap-3 no-underline" aria-label="ಗೋಕರ್ಣ ಮುಖ್ಯ ಕಡಲತೀರ ಮುಖಪುಟ">
+<a href={isEn ? '/en/' : '/'} class="inline-flex items-center gap-3 no-underline" aria-label={isEn ? 'Gokarna Main Beach guide home' : 'ಗೋಕರ್ಣ ಮುಖ್ಯ ಕಡಲತೀರ ಮುಖಪುಟ'}>
   <svg class:list={[compact ? 'h-9 w-9' : 'h-11 w-11']} viewBox="0 0 64 64" role="img" aria-hidden="true">
     <defs>
       <linearGradient id="g" x1="8" y1="8" x2="56" y2="58" gradientUnits="userSpaceOnUse">
@@ -20,6 +22,6 @@ const { compact = false, light = false } = Astro.props;
     <path d="M28 14h7l-1 11h-5l-1-11Zm-3 12h13l4 8H21l4-8Z" fill="#f4d6a4" opacity=".96"/>
   </svg>
   <span class:list={[compact ? 'text-base' : 'text-lg', 'font-extrabold tracking-tight', light ? 'text-white' : 'text-ocean-900']}>
-    ಗೋಕರ್ಣ ಕರಾವಳಿ ಮಾರ್ಗದರ್ಶಿ
+    {isEn ? 'Gokarna Coastal Guide' : 'ಗೋಕರ್ಣ ಕರಾವಳಿ ಮಾರ್ಗದರ್ಶಿ'}
   </span>
 </a>

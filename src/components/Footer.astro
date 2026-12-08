@@ -7,7 +7,7 @@ const isEn = Astro.props.lang === 'en';
 <footer class="mt-24 bg-ocean-900 text-ocean-50">
   <div class="shell grid gap-10 py-14 lg:grid-cols-[1.15fr_.85fr]">
     <div>
-      <Logo light />
+      <Logo light lang={isEn ? 'en' : 'kn'} />
       <div class="mt-6 max-w-3xl space-y-3 text-sm leading-7 text-ocean-100/90">
         {isEn ? (
           <>
@@ -27,9 +27,9 @@ const isEn = Astro.props.lang === 'en';
     <div class="lg:justify-self-end">
       <p class="text-sm font-extrabold text-white">{isEn ? 'Legal and preferences' : 'ಕಾನೂನು ಮತ್ತು ಆಯ್ಕೆಗಳು'}</p>
       <div class="mt-4 flex flex-col gap-3 text-sm text-ocean-100">
-        <a class="hover:text-white hover:underline" href="/privacy/">{isEn ? 'Privacy policy' : 'ಗೌಪ್ಯತಾ ನೀತಿ'}</a>
-        <a class="hover:text-white hover:underline" href="/terms/">{isEn ? 'Terms of service' : 'ಸೇವಾ ನಿಯಮಗಳು'}</a>
-        <a class="hover:text-white hover:underline" href="/cookies/">{isEn ? 'Cookie preferences' : 'ಕುಕೀ ಆಯ್ಕೆಗಳು'}</a>
+        <a class="hover:text-white hover:underline" href={isEn ? '/en/privacy/' : '/privacy/'}>{isEn ? 'Privacy policy' : 'ಗೌಪ್ಯತಾ ನೀತಿ'}</a>
+        <a class="hover:text-white hover:underline" href={isEn ? '/en/terms/' : '/terms/'}>{isEn ? 'Terms of service' : 'ಸೇವಾ ನಿಯಮಗಳು'}</a>
+        <a class="hover:text-white hover:underline" href={isEn ? '/en/cookies/' : '/cookies/'}>{isEn ? 'Cookie preferences' : 'ಕುಕೀ ಆಯ್ಕೆಗಳು'}</a>
       </div>
     </div>
   </div>

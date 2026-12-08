@@ -1,13 +1,20 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-interface Props { title: string; description: string; }
-const { title, description } = Astro.props;
-const fullTitle = title;
+interface Props { title: string; description: string; lang?: 'kn' | 'en'; slug: 'cookies' | 'privacy' | 'terms'; }
+const { title, description, lang = 'kn', slug } = Astro.props;
+const isEn = lang === 'en';
+const alternates = [
+  { lang: 'en', href: `/en/${slug}/` },
+  { lang: 'kn-IN', href: `/${slug}/` },
+];
 ---
-<BaseLayout title={fullTitle} description={description} robots="noindex,follow">
+<BaseLayout title={title} description={description} lang={lang} alternates={alternates} robots="noindex,follow">
   <section class="shell py-12 md:py-18">
     <div class="mx-auto max-w-4xl">
-      <a href="/" class="text-sm font-bold text-ocean-700 underline">← ಗೋಕರ್ಣ ಮುಖ್ಯ ಕಡಲತೀರ ಮಾರ್ಗದರ್ಶಿ</a>
+      <div class="flex flex-wrap justify-between gap-4 text-sm font-bold text-ocean-700">
+        <a href={isEn ? '/en/' : '/'} class="underline">{isEn ? '← Gokarna Main Beach guide' : '← ಗೋಕರ್ಣ ಮುಖ್ಯ ಕಡಲತೀರ ಮಾರ್ಗದರ್ಶಿ'}</a>
+        <a href={isEn ? `/${slug}/` : `/en/${slug}/`} lang={isEn ? 'kn-IN' : 'en'} class="underline">{isEn ? 'ಕನ್ನಡ' : 'English'}</a>
+      </div>
       <article class="prose-kannada mt-8 rounded-[2rem] border border-ocean-900/10 bg-white p-6 shadow-sm md:p-10">
         <slot />
       </article>

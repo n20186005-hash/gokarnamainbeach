@@ -11,7 +11,8 @@ export default {
     const explicitError = /\/(?:404|404\.html)\/?$/.test(url.pathname);
     let routed = request;
     if (explicitError) {
-      const missing = new URL('/__missing_error_page__', url);
+      const prefix = /^\/en(?:\/|$)/.test(url.pathname) ? '/en' : '';
+      const missing = new URL(`${prefix}/__missing_error_page__`, url);
       routed = new Request(missing, request);
     }
     const response = await astro.fetch(routed, env, context);

@@ -1,17 +1,18 @@
 ---
 import Logo from './Logo.astro';
+interface Props { lang: 'kn' | 'en'; }
+const { lang } = Astro.props;
 const path = Astro.url.pathname;
 const home = path === '/' || path === '/en/';
-const isEn = path.startsWith('/en');
-// The language switcher is only shown on the two home pages, since only the
-// home exists in both languages (subpages are English-only).
+const isEn = lang === 'en';
+// Paired detail pages provide their own same-page language switch.
 const showSwitch = (isEn && path === '/en/') || (!isEn && path === '/');
 const switchPath = isEn ? '/' : '/en/';
 const switchLabel = isEn ? 'ಕನ್ನಡ' : 'English';
 ---
 <header class="sticky top-0 z-50 border-b border-ocean-900/10 bg-sand-50/95 backdrop-blur-xl">
   <div class="shell flex min-h-18 items-center justify-between gap-5 py-3">
-    <Logo compact />
+    <Logo compact lang={lang} />
     <nav aria-label={isEn ? 'Main navigation' : 'ಮುಖ್ಯ ಸಂಚರಣೆ'} class="hidden items-center gap-6 text-sm font-bold text-ocean-900 md:flex">
       {home ? (
         isEn ? (
@@ -40,7 +41,7 @@ const switchLabel = isEn ? 'ಕನ್ನಡ' : 'English';
     </nav>
     <div class="flex items-center gap-3">
       {showSwitch && (
-        <a href={switchPath} class="rounded-full border border-ocean-900/15 px-4 py-2.5 text-sm font-bold text-ocean-900 hover:bg-ocean-900 hover:text-white">
+        <a href={switchPath} lang={isEn ? 'kn-IN' : 'en'} class="rounded-full border border-ocean-900/15 px-4 py-2.5 text-sm font-bold text-ocean-900 hover:bg-ocean-900 hover:text-white">
           {switchLabel}
         </a>
       )}

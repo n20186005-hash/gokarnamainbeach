@@ -28,6 +28,7 @@ const {
 } = Astro.props;
 const canonical = Astro.site && canonicalPath !== null ? new URL(canonicalPath, Astro.site).toString() : undefined;
 const socialImage = image ? new URL(image, Astro.site).toString() : undefined;
+const mainId = lang === 'en' ? 'main-content' : 'ಮುಖ್ಯವಿಷಯ';
 const htmlLang = lang === 'en' ? 'en' : 'kn-IN';
 const ogLocale = lang === 'en' ? 'en_IN' : 'kn_IN';
 ---
@@ -41,7 +42,7 @@ const ogLocale = lang === 'en' ? 'en_IN' : 'kn_IN';
     <meta name="robots" content={robots} />
     <meta property="og:type" content="website" />
     <meta property="og:locale" content={ogLocale} />
-    <meta property="og:site_name" content={SITE_NAME} />
+    <meta property="og:site_name" content={lang === 'en' ? 'Gokarna Main Beach Visitor Guide' : SITE_NAME} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     {canonical && <link rel="canonical" href={canonical} />}
@@ -60,7 +61,7 @@ const ogLocale = lang === 'en' ? 'en_IN' : 'kn_IN';
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <meta name="apple-mobile-web-app-status-bar-style" content="default" />
-    <meta name="apple-mobile-web-app-title" content="Gokarna Beach" />
+    <meta name="apple-mobile-web-app-title" content={lang === 'en' ? 'Gokarna Beach' : 'ಗೋಕರ್ಣ ಕಡಲತೀರ'} />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="icon" href="/icons/favicon-32.png" sizes="32x32" />
     <link rel="icon" href="/icons/favicon-16.png" sizes="16x16" />
@@ -77,9 +78,9 @@ const ogLocale = lang === 'en' ? 'en_IN' : 'kn_IN';
     </script>
   </head>
   <body>
-    <a class="skip-link" href="#ಮುಖ್ಯವಿಷಯ">{lang === 'en' ? 'Skip to main content' : 'ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ'}</a>
-    <Header />
-    <main id="ಮುಖ್ಯವಿಷಯ"><slot /></main>
+    <a class="skip-link" href={`#${mainId}`}>{lang === 'en' ? 'Skip to main content' : 'ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ'}</a>
+    <Header lang={lang} />
+    <main id={mainId}><slot /></main>
     <Footer lang={lang} />
   </body>
 </html>
