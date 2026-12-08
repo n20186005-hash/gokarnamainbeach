@@ -2,7 +2,6 @@ const resortSource = 'https://www.google.com/travel/hotels/entity/ChkI2oDVkZvwxY
 const cafeSource = 'https://www.google.com/travel/hotels/entity/ChoI6vit7LLVkpjsARoNL2cvMTFkZHg3Y2dsaxAB?gsas=1';
 
 export const reviewDate = '2026-12-08';
-export const reviewSource = { resort: resortSource, cafe: cafeSource };
 
 interface PlaceVisit {
   name: string;

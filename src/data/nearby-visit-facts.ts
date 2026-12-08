@@ -1,5 +1,3 @@
-import { reviewSource } from './place-visits';
-
 interface VisitFacts {
   hours?: string;
   fees?: string;
@@ -24,10 +22,4 @@ export const nearbyVisitFacts: Record<string, { en: VisitFacts; kn: VisitFacts }
     en: { operator: 'Directorate General of Lighthouses and Lightships', information: 'https://lighthouse.nic.in/node/248/', fees: 'Use the lighthouse ticket portal to check admission and arrange the boat separately.' },
     kn: { operator: 'ದೀಪಸ್ತಂಭಗಳು ಮತ್ತು ದೀಪನೌಕೆಗಳ ಮಹಾನಿರ್ದೇಶನಾಲಯ', information: 'https://lighthouse.nic.in/node/248/', fees: 'ಪ್ರವೇಶದ ದರವನ್ನು ದೀಪಸ್ತಂಭದ ಟಿಕೆಟ್ ತಾಣದಲ್ಲಿ ನೋಡಿ. ದೋಣಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಏರ್ಪಡಿಸಿ.' },
   },
-};
-
-export const nearbyReviews: Record<string, { score: number; count: number; url: string }> = {
-  'mirjan-fort': { score: 4.3, count: 14500, url: reviewSource.resort },
-  'belekan-beach': { score: 4.4, count: 543, url: reviewSource.resort },
-  'gogarbha-shiva-cave': { score: 4.4, count: 1039, url: reviewSource.resort },
 };
