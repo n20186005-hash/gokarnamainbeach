@@ -1,4 +1,5 @@
 ---
+import HomeNearbyGuides from '../../components/HomeNearbyGuides.astro';
 import PhotoCredit from '../../components/PhotoCredit.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import WeatherSection from '../../components/WeatherSection.astro';
@@ -252,6 +253,8 @@ const jsonLd = [enAttractionSchema(Astro.site ? Astro.site.toString() : undefine
       </div>
     </div>
   </section>
+
+  <HomeNearbyGuides lang="en" />
 
   <section id="topics" class="shell py-18 md:py-24">
     <div class="max-w-3xl">

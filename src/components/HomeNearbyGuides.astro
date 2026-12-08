@@ -1,0 +1,28 @@
+---
+import { nearbyGuideLabels } from '../data/nearby-guide';
+import { nearbyPath, nearbyPlaces, type Language } from '../data/nearby';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const labels = nearbyGuideLabels[lang];
+const guideSlugs = ['mirjan-fort', 'yana-caves', 'sharavathi-mangrove-boardwalk', 'aghanashini-estuary', 'tadri-port', 'nirvana-beach'];
+const guides = guideSlugs.map((slug) => {
+  const place = nearbyPlaces.find((candidate) => candidate.slug === slug);
+  if (!place) throw new Error(`Missing home guide: ${slug}`);
+  return place;
+});
+---
+<section class="shell py-14 md:py-18" aria-labelledby="nearby-guides">
+  <h2 id="nearby-guides" class="section-title">{labels.nearby}</h2>
+  <ul class="mt-6 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {guides.map((place) => (
+      <li>
+        <a href={nearbyPath(lang, place.slug)} class="card block h-full p-5 no-underline hover:shadow-md">
+          <span class="block font-extrabold text-ocean-900">{place[lang].name}</span>
+          <span class="mt-1 block text-sm text-slate-600">{place[lang].area}</span>
+        </a>
+      </li>
+    ))}
+  </ul>
+  <a href={nearbyPath(lang)} class="mt-6 inline-block font-bold text-ocean-700 underline">{labels.all}</a>
+</section>

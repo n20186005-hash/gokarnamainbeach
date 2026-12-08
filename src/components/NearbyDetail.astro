@@ -1,5 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { additionalNearbyPhotos, nearbyGuideContent, nearbyGuideLabels } from '../data/nearby-guide';
+import { nearbyManagement, visitorGuidance } from '../data/nearby-management';
 import { aghanashiniRouteCopy, aghanashiniRouteSlug } from '../data/aghanashini-route';
 import { nearbyAlternates, nearbyLabels, nearbyPath, nearbyPlaces, visitPlanning } from '../data/nearby';
 import { nearbyVisitFacts } from '../data/nearby-visit-facts';
@@ -10,7 +12,12 @@ interface Props { lang: Language; place: NearbyPlace }
 const { lang, place } = Astro.props;
 const copy = place[lang];
 const labels = nearbyLabels[lang];
-const { url: map, rating: review } = nearbyMapListing(place, lang);
+const guide = nearbyGuideContent[place.slug]?.[lang];
+if (!guide) throw new Error(`Missing localized guide for ${place.slug}`);
+const guideLabels = nearbyGuideLabels[lang];
+const management = nearbyManagement[place.slug];
+const extraPhoto = additionalNearbyPhotos[place.slug];
+const { url: map, rating: review, listing } = nearbyMapListing(place, lang);
 const [defaultHours, defaultFees] = visitPlanning(place, lang);
 const facts = nearbyVisitFacts[place.slug]?.[lang];
 const hours = facts?.hours ?? defaultHours;
@@ -24,7 +31,7 @@ const reviewSource = review?.publisher === 'wanderlog'
 const photo = place.photo && `/images/nearby/${place.slug}.webp`;
 const related = nearbyPlaces.filter((candidate) => candidate.group === place.group && candidate.slug !== place.slug).slice(0, 4);
 const faq = [
-  [labels.timeQuestion, hours], [labels.costQuestion, fees],
+  [guide.question, guide.answer], [labels.timeQuestion, hours], [labels.costQuestion, fees],
   [labels.carQuestion, copy.arrival], [labels.photoQuestion, copy.photoTip], [labels.mapQuestion, labels.mapAnswer],
 ];
 const schema = {
@@ -54,6 +61,7 @@ const schema = {
           <div class="mt-3 text-sm text-ocean-700">
             <p class="font-bold">{reviewText}</p>
             <a href={review.source} class="underline">{reviewSource}</a>
+            {listing && <a href={listing} class="mt-1 block underline">{guideLabels.listing}</a>}
           </div>
         )}
         <a href={map} class="mt-5 inline-block rounded-full bg-ocean-900 px-5 py-3 text-sm font-bold text-white">{labels.map}</a>
@@ -67,7 +75,24 @@ const schema = {
     </div>
   </section>
 
-  <section class="bg-ocean-50 py-12">
+  <section class="bg-ocean-50 py-12" aria-labelledby="about-place">
+    <div class="shell">
+      <div class="max-w-3xl">
+        <h2 id="about-place" class="section-title">{lang === 'en' ? `About ${copy.name}` : `${copy.name} ಕುರಿತು`}</h2>
+        <p class="mt-4 font-bold text-ocean-900">{management || facts?.operator ? guideLabels.management : guideLabels.access}</p>
+        <p class="mt-2 leading-7">
+          {management?.[lang] ?? facts?.operator ?? visitorGuidance[lang]}
+        </p>
+        <p class="mt-2 text-sm"><a class="underline text-ocean-700" href={management?.source ?? facts?.information ?? place.source}>{labels.source}</a></p>
+      </div>
+      <div class="mt-7 max-w-3xl">
+        <h3 class="text-xl font-black text-ocean-900">{guideLabels.background}</h3>
+        <p class="mt-3 leading-7">{guide.background}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-12">
     <div class="shell grid gap-6 lg:grid-cols-2">
       <div class="card p-7">
         <h2 class="text-xl font-black text-ocean-900">{labels.details}</h2>
@@ -86,10 +111,16 @@ const schema = {
         {copy.context && <p class="mt-3 leading-7">{copy.context}</p>}
         <h2 class="mt-6 text-xl font-black text-ocean-900">{labels.walk}</h2>
         <ol class="mt-4 list-decimal space-y-2 pl-5 leading-7">
-          <li>{copy.arrival}</li><li>{copy.photoTip}</li><li>{labels.return}</li>
+          <li>{copy.arrival}</li><li>{guide.walk}</li><li>{labels.return}</li>
         </ol>
         <h2 class="mt-6 text-xl font-black text-ocean-900">{labels.photos}</h2>
         <p class="mt-4 leading-7">{copy.photoTip}</p>
+        {extraPhoto && (
+          <figure class="mt-5">
+            <img src={`/images/nearby/${place.slug}-detail.webp`} alt={extraPhoto[lang]} class="w-full rounded-2xl object-contain" loading="lazy" />
+            <figcaption class="mt-2 text-sm text-slate-600">{extraPhoto[lang]} · <a href={extraPhoto.source} class="underline">{labels.photoSource}</a></figcaption>
+          </figure>
+        )}
       </div>
     </div>
   </section>
@@ -99,6 +130,9 @@ const schema = {
     <div class="mt-6 grid gap-3">
       {faq.map(([question, answer]) => <details class="card p-5"><summary class="cursor-pointer font-bold text-ocean-900">{question}</summary><p class="mt-3 leading-7 text-slate-700">{answer}</p></details>)}
     </div>
+    <h2 class="section-title mt-10">{guideLabels.navigation}</h2>
+    <p class="mt-3 leading-7">{copy.area}</p>
+    <a href={map} class="mt-3 inline-block font-bold text-ocean-700 underline">{labels.map}</a>
     <h2 class="section-title mt-10">{labels.related}</h2>
     {place.group === 'aghanashini' && <a class="mt-4 inline-block font-bold text-ocean-700 underline" href={nearbyPath(lang, aghanashiniRouteSlug)}>{aghanashiniRouteCopy[lang].title}</a>}
     <ul class="mt-6 grid gap-3 sm:grid-cols-2">

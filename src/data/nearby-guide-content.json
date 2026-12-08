@@ -1,0 +1,478 @@
+{
+  "mirjan-fort": {
+    "en": {
+      "background": "The fort is associated with the coastal pepper trade and Queen Chennabhairadevi. Its laterite ramparts, gateways and wells show how a defended enclosure was supplied and entered.",
+      "walk": "Start at the main gateway, compare the bastions from the courtyard, then look for the wells from behind their barriers. Leave about an hour.",
+      "question": "What changes after rain?",
+      "answer": "The laterite turns darker and moss stands out. Stay on firm paths because wet masonry and steps are slippery."
+    },
+    "kn": {
+      "background": "ಈ ಕೋಟೆಗೆ ಕರಾವಳಿಯ ಮೆಣಸು ವ್ಯಾಪಾರ ಮತ್ತು ರಾಣಿ ಚೆನ್ನಭೈರಾದೇವಿಯ ನೆನಪು ಬೆಸೆದಿದೆ. ಜಂಬಿಟ್ಟಿಗೆ ಗೋಡೆಗಳು, ದ್ವಾರಗಳು ಮತ್ತು ಬಾವಿಗಳು ರಕ್ಷಣೆಯ ಜೊತೆಗೆ ನೀರಿನ ವ್ಯವಸ್ಥೆಯನ್ನೂ ತೋರಿಸುತ್ತವೆ.",
+      "walk": "ಮುಖ್ಯ ದ್ವಾರದಿಂದ ಆರಂಭಿಸಿ ಅಂಗಳದಿಂದ ಬುರುಜುಗಳನ್ನು ಹೋಲಿಸಿ. ಬಳಿಕ ತಡೆಗೋಡೆಯ ಹಿಂದಿನಿಂದ ಬಾವಿಗಳನ್ನು ನೋಡಿ. ಸುಮಾರು ಒಂದು ಗಂಟೆ ಇಡಿ.",
+      "question": "ಮಳೆಯ ನಂತರ ಏನು ಬದಲಾಗುತ್ತದೆ?",
+      "answer": "ಜಂಬಿಟ್ಟಿಗೆ ಕಲ್ಲು ಗಾಢವಾಗುತ್ತದೆ ಮತ್ತು ಪಾಚಿ ಎದ್ದು ಕಾಣುತ್ತದೆ. ಒದ್ದೆಯಾದ ಮೆಟ್ಟಿಲು ಜಾರುವುದರಿಂದ ಗಟ್ಟಿ ದಾರಿಯಲ್ಲೇ ಇರಿ."
+    }
+  },
+  "yana-caves": {
+    "en": {
+      "background": "Yana’s landmarks are the dark limestone towers of Bhairaveshwara and Mohini, shaped by erosion. The shrine at the foot of Bhairaveshwara adds a pilgrimage stop to the forest walk.",
+      "walk": "Start at the signed trailhead, pause where both towers first come into view, then follow the designated approach to the shrine and return the same way.",
+      "question": "Which trailhead should my driver use?",
+      "answer": "Agree on the Kumta-side or Sirsi-side approach and the pickup before entering the forest."
+    },
+    "kn": {
+      "background": "ಸವೆತದಿಂದ ರೂಪಗೊಂಡ ಭೈರವೇಶ್ವರ ಮತ್ತು ಮೋಹಿನಿ ಸುಣ್ಣಕಲ್ಲಿನ ಕಪ್ಪು ಶಿಖರಗಳು ಯಾಣದ ಗುರುತುಗಳು. ಭೈರವೇಶ್ವರ ಶಿಖರದ ತಪ್ಪಲಿನ ದೇವಾಲಯ ಕಾಡಿನ ನಡಿಗೆಗೆ ಯಾತ್ರೆಯ ಆಯಾಮ ನೀಡುತ್ತದೆ.",
+      "walk": "ಗುರುತಿಸಿದ ಕಾಲುದಾರಿಯಿಂದ ಆರಂಭಿಸಿ ಎರಡೂ ಶಿಖರಗಳು ಮೊದಲು ಕಾಣುವಲ್ಲಿ ನಿಲ್ಲಿ. ದೇವಾಲಯದ ಗುರುತಿಸಿದ ದಾರಿಯಲ್ಲಿ ಹೋಗಿ ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಿ.",
+      "question": "ಚಾಲಕರು ಯಾವ ಪ್ರವೇಶಕ್ಕೆ ಬರಬೇಕು?",
+      "answer": "ಕಾಡಿಗೆ ಹೋಗುವ ಮುನ್ನ ಕುಮಟಾ ಅಥವಾ ಶಿರಸಿ ಕಡೆಯ ಪ್ರವೇಶ ಮತ್ತು ಮರಳುವ ವಾಹನದ ಸ್ಥಳ ನಿಗದಿಪಡಿಸಿ."
+    }
+  },
+  "vibhuthi-falls": {
+    "en": {
+      "background": "The name refers to limestone in the area. The main sight is the cascade descending through successive rock shelves below the forest canopy.",
+      "walk": "Walk from the Achave-side approach to the viewing area, look for the upper drop through the trees and return before the trail loses daylight.",
+      "question": "Where can I see the falls without entering the pool?",
+      "answer": "Look from dry ground near the end of the visitor path, clear of spray and slick rocks."
+    },
+    "kn": {
+      "background": "ಈ ಪ್ರದೇಶದ ಸುಣ್ಣಕಲ್ಲಿಗೆ ಜಲಪಾತದ ಹೆಸರು ಸಂಬಂಧಿಸಿದೆ. ಕಾಡಿನ ಮರಗಳ ನಡುವೆ ಹಲವು ಬಂಡೆ ಹಂತಗಳನ್ನು ದಾಟಿ ಬೀಳುವ ನೀರೇ ಮುಖ್ಯ ದೃಶ್ಯ.",
+      "walk": "ಅಚವೆ ಕಡೆಯ ದಾರಿಯಿಂದ ವೀಕ್ಷಣಾ ಸ್ಥಳಕ್ಕೆ ನಡೆದು ಮರಗಳ ನಡುವಿನ ಮೇಲಿನ ಧಾರೆಯನ್ನು ಗಮನಿಸಿ. ಬೆಳಕಿರುವಾಗಲೇ ಮರಳಿ.",
+      "question": "ಕೊಳಕ್ಕೆ ಇಳಿಯದೆ ಜಲಪಾತ ಎಲ್ಲಿಂದ ಕಾಣುತ್ತದೆ?",
+      "answer": "ಸಂದರ್ಶಕರ ಕಾಲುದಾರಿಯ ಕೊನೆಯ ಒಣ ನೆಲದಿಂದ ನೋಡಿ. ಸಿಂಪಡಣೆ ಮತ್ತು ಜಾರುವ ಕಲ್ಲುಗಳಿಂದ ದೂರವಿರಿ."
+    }
+  },
+  "nadhibag-beach": {
+    "en": {
+      "background": "The beach owes its shape to the river meeting the open bay. Watch the contrast between the smooth inner water and the exposed seaward shore.",
+      "walk": "From the village access follow the dry sand towards the bay view, stop short of the river mouth, then return to the same approach.",
+      "question": "Can I walk across the river mouth?",
+      "answer": "Use the beach as an out-and-back walk. The mouth is a changing tidal channel."
+    },
+    "kn": {
+      "background": "ನದಿ ತೆರೆದ ಕೊಲ್ಲಿಯನ್ನು ಸೇರುವುದರಿಂದ ತೀರಕ್ಕೆ ಈ ಆಕಾರ ಬಂದಿದೆ. ಒಳಗಿನ ಶಾಂತ ನೀರು ಮತ್ತು ಸಮುದ್ರದ ಅಲೆಗಳಿಗೆ ತೆರೆದ ತೀರದ ವ್ಯತ್ಯಾಸ ನೋಡಿ.",
+      "walk": "ಊರಿನ ಪ್ರವೇಶದಿಂದ ಒಣ ಮರಳಿನಲ್ಲಿ ಕೊಲ್ಲಿಯ ನೋಟದವರೆಗೆ ನಡೆದು ನದಿಮುಖದ ಮುಂಚೆಯೇ ನಿಲ್ಲಿ. ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಿ.",
+      "question": "ನದಿಮುಖವನ್ನು ನಡೆದು ದಾಟಬಹುದೇ?",
+      "answer": "ಕಡಲತೀರದಲ್ಲಿ ನಡೆದು ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಿ. ನದಿಮುಖದ ಕಾಲುವೆ ಉಬ್ಬರವಿಳಿತದೊಂದಿಗೆ ಬದಲಾಗುತ್ತದೆ."
+    }
+  },
+  "apsarakonda-falls": {
+    "en": {
+      "background": "The cascade, temple precinct and coast sit on different levels near Apsarakonda. The waterfall is best understood from the lower approach, where the rock face and the basin are visible together.",
+      "walk": "Follow the waterfall signs from the upper access, view the cascade from the dry edge and leave time to walk back uphill.",
+      "question": "Should I use the beach entrance?",
+      "answer": "For the falls, set your destination to Apsarakonda Waterfalls and follow the signed waterfall access."
+    },
+    "kn": {
+      "background": "ಜಲಪಾತ, ದೇವಾಲಯದ ಆವರಣ ಮತ್ತು ಕರಾವಳಿ ಅಪ್ಸರಕೊಂಡದ ಬೇರೆ ಬೇರೆ ಎತ್ತರದಲ್ಲಿವೆ. ಕೆಳಗಿನ ದಾರಿಯಿಂದ ಬಂಡೆ ಮತ್ತು ಕೊಳ ಎರಡೂ ಒಟ್ಟಿಗೆ ಕಾಣುತ್ತವೆ.",
+      "walk": "ಮೇಲಿನ ಪ್ರವೇಶದಿಂದ ಜಲಪಾತದ ಫಲಕಗಳನ್ನು ಅನುಸರಿಸಿ, ಒಣ ಅಂಚಿನಿಂದ ಧಾರೆ ನೋಡಿ. ಹಿಂತಿರುಗಿ ಮೇಲೆ ಹತ್ತಲು ಸಮಯ ಇಡಿ.",
+      "question": "ಕಡಲತೀರದ ಪ್ರವೇಶವನ್ನೇ ಬಳಸಬೇಕೇ?",
+      "answer": "ಜಲಪಾತಕ್ಕೆ ಅಪ್ಸರಕೊಂಡ ಜಲಪಾತವನ್ನೇ ಗುರಿಯಾಗಿ ಇಟ್ಟು ಅದರ ಪ್ರವೇಶ ಫಲಕ ಅನುಸರಿಸಿ."
+    }
+  },
+  "sharavathi-mangrove-boardwalk": {
+    "en": {
+      "background": "The raised walkway lets visitors see mangrove roots at water level while keeping foot traffic above the mud. Look for roots branching between the main trunks and the tidal channels.",
+      "walk": "Set out from the boardwalk entrance, pause where the deck opens towards the river, then return on the same deck. Step aside for people passing.",
+      "question": "Is this the boarding point for backwater boats?",
+      "answer": "Use the boardwalk entrance for the walk and confirm your boat’s jetty separately with the operator."
+    },
+    "kn": {
+      "background": "ಎತ್ತರದ ನಡಿಗೆದಾರಿ ಕೆಸರಿನ ಮೇಲೆ ಕಾಲಿಡದೆ ನೀರಿನ ಮಟ್ಟದಲ್ಲಿರುವ ಕಾಂಡ್ಲಾ ಬೇರುಗಳನ್ನು ನೋಡಲು ನೆರವಾಗುತ್ತದೆ. ಕಾಂಡ ಮತ್ತು ಉಬ್ಬರವಿಳಿತದ ಕಾಲುವೆಗಳ ನಡುವಿನ ಬೇರುಗಳನ್ನು ಗಮನಿಸಿ.",
+      "walk": "ನಡಿಗೆದಾರಿಯ ಪ್ರವೇಶದಿಂದ ನಡೆದು ನದಿಯ ನೋಟ ತೆರೆದುಕೊಳ್ಳುವ ಕಡೆ ನಿಲ್ಲಿ. ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಿ. ಎದುರಿನಿಂದ ಬರುವವರಿಗೆ ಜಾಗ ಬಿಡಿ.",
+      "question": "ಇದೇ ಹಿನ್ನೀರಿನ ದೋಣಿ ಹತ್ತುವ ಸ್ಥಳವೇ?",
+      "answer": "ನಡಿಗೆಗೆ ನಡಿಗೆದಾರಿಯ ಪ್ರವೇಶ ಬಳಸಿ. ದೋಣಿ ತಂಗುದಾಣವನ್ನು ಅದರ ನಿರ್ವಾಹಕರ ಬಳಿ ಪ್ರತ್ಯೇಕವಾಗಿ ಕೇಳಿ."
+    }
+  },
+  "sharavati-backwaters": {
+    "en": {
+      "background": "The Sharavati’s tidal channels have long supported riverside livelihoods. Compare the open estuary with the narrower passages where mangroves grow along the bank.",
+      "walk": "Meet at the confirmed jetty, watch the transition from open water to sheltered banks during the ride, then return to the agreed landing before continuing.",
+      "question": "What should I confirm before paying?",
+      "answer": "Agree on the jetty, ride length, full fare, life jackets and return point."
+    },
+    "kn": {
+      "background": "ಶರಾವತಿಯ ಉಬ್ಬರವಿಳಿತದ ಕಾಲುವೆಗಳು ಬಹುಕಾಲದಿಂದ ನದಿದಡದ ಜೀವನಕ್ಕೆ ಆಧಾರ. ತೆರೆದ ನದೀಮುಖವನ್ನು ದಡದ ಕಾಂಡ್ಲಾ ಮರಗಳ ನಡುವಿನ ಕಿರಿದಾದ ಕಾಲುವೆಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ.",
+      "walk": "ಖಚಿತಪಡಿಸಿದ ತಂಗುದಾಣದಲ್ಲಿ ಸೇರಿ, ದೋಣಿಯಿಂದ ತೆರೆದ ನೀರಿನಿಂದ ಮರಗಳ ದಡಕ್ಕೆ ಆಗುವ ಬದಲಾವಣೆ ನೋಡಿ. ಮುಂದಿನ ಪ್ರಯಾಣಕ್ಕೆ ಮುನ್ನ ನಿಗದಿಪಡಿಸಿದ ದಡದಲ್ಲೇ ಇಳಿಯಿರಿ.",
+      "question": "ಹಣ ಕೊಡುವ ಮೊದಲು ಏನು ಕೇಳಬೇಕು?",
+      "answer": "ತಂಗುದಾಣ, ವಿಹಾರದ ಅವಧಿ, ಪೂರ್ಣ ದರ, ಜೀವರಕ್ಷಕ ಕವಚ ಮತ್ತು ಮರಳುವ ಸ್ಥಳ ನಿಗದಿಪಡಿಸಿ."
+    }
+  },
+  "tilmati-beach": {
+    "en": {
+      "background": "The cove is known for dark grains that resemble black sesame. Compare the strip of dark sand with the lighter material and the rocky edges of the bay.",
+      "walk": "Approach from Majali, use the established path, view the cove from firm ground and return before the light fades.",
+      "question": "Is there a simple short walk from a roadside drop-off?",
+      "answer": "Plan time for the path from the Majali side and the return. Use Majali Beach itself for a simpler roadside shore stop."
+    },
+    "kn": {
+      "background": "ಕಪ್ಪು ಎಳ್ಳಿನಂಥ ಮರಳುಕಣಗಳಿಂದ ಈ ಕೊಲ್ಲಿ ಪ್ರಸಿದ್ಧ. ಕಪ್ಪು ಮರಳಿನ ಪಟ್ಟಿಯನ್ನು ತೆಳು ಬಣ್ಣದ ಮರಳು ಮತ್ತು ಕೊಲ್ಲಿಯ ಬಂಡೆಯ ಅಂಚುಗಳೊಂದಿಗೆ ಹೋಲಿಸಿ.",
+      "walk": "ಮಾಜಾಳಿ ಕಡೆಯಿಂದ ಬಳಕೆಯಲ್ಲಿರುವ ದಾರಿಯಲ್ಲಿ ಬಂದು ಗಟ್ಟಿ ನೆಲದಿಂದ ಕೊಲ್ಲಿಯನ್ನು ನೋಡಿ. ಬೆಳಕು ಕಡಿಮೆಯಾಗುವ ಮೊದಲು ಮರಳಿ.",
+      "question": "ರಸ್ತೆಯಿಂದ ಇಳಿದ ತಕ್ಷಣ ಸಣ್ಣ ನಡಿಗೆಯಲ್ಲಿ ತಲುಪಬಹುದೇ?",
+      "answer": "ಮಾಜಾಳಿ ಕಡೆಯಿಂದ ನಡೆದು ಮರಳಲು ಸಮಯ ಇಡಿ. ರಸ್ತೆಯಿಂದ ಸುಲಭವಾಗಿ ತೀರ ತಲುಪಲು ಮಾಜಾಳಿ ಕಡಲತೀರವನ್ನು ಆಯ್ದುಕೊಳ್ಳಿ."
+    }
+  },
+  "belekan-beach": {
+    "en": {
+      "background": "Belekan sits at an inlet near the end of the road south of Gokarna. Its sheltered water and moored boats give it a different character from the surf-facing beaches.",
+      "walk": "Start where the village road meets the shore, walk to a clear inlet view, and keep the same access for your return vehicle.",
+      "question": "Is this a useful short stop without doing the coastal trek?",
+      "answer": "Yes. View the sheltered inlet from the village approach and return to the road."
+    },
+    "kn": {
+      "background": "ಬೆಲೆಕಾನ್ ಗೋಕರ್ಣದ ದಕ್ಷಿಣದ ರಸ್ತೆಯ ಕೊನೆಯ ಬಳಿಯ ಒಳಕೊಲ್ಲಿಯಲ್ಲಿದೆ. ಆಸರೆಯ ನೀರು ಮತ್ತು ನಿಲ್ಲಿಸಿರುವ ದೋಣಿಗಳು ತೆರೆದ ಸಮುದ್ರದ ತೀರಕ್ಕಿಂತ ಬೇರೆ ನೋಟ ಕೊಡುತ್ತವೆ.",
+      "walk": "ಊರಿನ ರಸ್ತೆ ತೀರ ಸೇರುವಲ್ಲಿ ಆರಂಭಿಸಿ ಒಳಕೊಲ್ಲಿ ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವವರೆಗೆ ನಡೆಯಿರಿ. ಮರಳುವ ವಾಹನಕ್ಕೆ ಅದೇ ಪ್ರವೇಶವನ್ನು ಉಳಿಸಿಕೊಳ್ಳಿ.",
+      "question": "ಕರಾವಳಿಯ ಚಾರಣವಿಲ್ಲದೆ ಚಿಕ್ಕ ಭೇಟಿ ಸಾಧ್ಯವೇ?",
+      "answer": "ಹೌದು. ಊರಿನ ದಾರಿಯಿಂದ ಒಳಕೊಲ್ಲಿ ನೋಡಿ ಮತ್ತೆ ರಸ್ತೆಗೆ ಮರಳಿ."
+    }
+  },
+  "sathodi-falls": {
+    "en": {
+      "background": "Streams meet in the forest above Sathodi and fall over a broad rock lip. The rectangular curtain contrasts with the narrower channels feeding it.",
+      "walk": "From the road end, follow the visitor approach to the view of the broad fall. Watch from firm ground and leave driving time for the return to Yellapur.",
+      "question": "What is the best short visit?",
+      "answer": "Make the waterfall viewpoint your turnaround and keep the rocky pool edge out of the walk."
+    },
+    "kn": {
+      "background": "ಸಾತೊಡ್ಡಿಯ ಮೇಲಿನ ಕಾಡಿನಲ್ಲಿ ತೊರೆಗಳು ಸೇರಿ ಅಗಲ ಬಂಡೆಯ ಅಂಚಿನಿಂದ ಬೀಳುತ್ತವೆ. ಅಗಲವಾದ ಧಾರೆಗೆ ನೀರು ತರುವ ಕಿರಿದಾದ ಕಾಲುವೆಗಳು ಬೇರೆ ಕಾಣುತ್ತವೆ.",
+      "walk": "ರಸ್ತೆಯ ಕೊನೆಯಿಂದ ಸಂದರ್ಶಕರ ದಾರಿಯಲ್ಲಿ ಧಾರೆ ಅಗಲವಾಗಿ ಕಾಣುವಲ್ಲಿಗೆ ಬನ್ನಿ. ಗಟ್ಟಿ ನೆಲದಿಂದ ನೋಡಿ, ಯಲ್ಲಾಪುರಕ್ಕೆ ಮರಳಲು ಸಮಯ ಇಡಿ.",
+      "question": "ಚಿಕ್ಕ ಭೇಟಿಯಲ್ಲಿ ಏನು ಮಾಡಬಹುದು?",
+      "answer": "ಜಲಪಾತದ ವೀಕ್ಷಣಾ ಸ್ಥಳದಿಂದಲೇ ಮರಳಿ. ಕೊಳದ ಬಂಡೆಯ ಅಂಚಿಗೆ ಹೋಗಬೇಡಿ."
+    }
+  },
+  "magod-falls": {
+    "en": {
+      "background": "The Bedti River drops in stages into a deep wooded gorge. From the lookout you can read the shape of the rock face and follow the falls across successive levels.",
+      "walk": "Go to the Magod lookout from Yellapur, compare the upper and lower drops from the visitor side and turn back by the same access.",
+      "question": "Can I see the falls from the riverbed?",
+      "answer": "Plan your visit around the lookout across the gorge, where both drops can be seen when visibility is clear."
+    },
+    "kn": {
+      "background": "ಬೇಡ್ತಿ ನದಿ ಕಾಡಿನಿಂದ ತುಂಬಿದ ಆಳ ಕಣಿವೆಗೆ ಹಂತ ಹಂತವಾಗಿ ಬೀಳುತ್ತದೆ. ವೀಕ್ಷಣಾ ಸ್ಥಳದಿಂದ ಬಂಡೆಯ ಆಕಾರ ಮತ್ತು ಧಾರೆಯ ಹಂತಗಳನ್ನು ಗಮನಿಸಬಹುದು.",
+      "walk": "ಯಲ್ಲಾಪುರದಿಂದ ಮಾಗೋಡು ವೀಕ್ಷಣಾ ಸ್ಥಳಕ್ಕೆ ಬಂದು ಮೇಲಿನ ಮತ್ತು ಕೆಳಗಿನ ಧಾರೆಗಳನ್ನು ಸಂದರ್ಶಕರ ಕಡೆಯಿಂದ ಹೋಲಿಸಿ. ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಿ.",
+      "question": "ನದಿಪಾತ್ರದಿಂದ ಜಲಪಾತ ನೋಡಬಹುದೇ?",
+      "answer": "ಎರಡೂ ಧಾರೆಗಳು ಸ್ಪಷ್ಟವಾಗಿ ಕಾಣುವ ಕಣಿವೆಯ ಎದುರಿನ ವೀಕ್ಷಣಾ ಸ್ಥಳಕ್ಕೆ ಭೇಟಿಯನ್ನು ಯೋಜಿಸಿ."
+    }
+  },
+  "jenukallu-gudda": {
+    "en": {
+      "background": "The viewpoint looks over successive Western Ghats ridges. The near slopes and distant ridgelines separate as the light changes, making the valley’s depth easy to see.",
+      "walk": "Use the marked viewpoint approach near Magod, stop at the established viewing edge and return before the road gets dark.",
+      "question": "Should I pair it with Magod Falls?",
+      "answer": "Yes. Keep time for both viewpoints and allow for slower driving if mist covers the ridge road."
+    },
+    "kn": {
+      "background": "ಈ ವೀಕ್ಷಣಾ ಸ್ಥಳದಿಂದ ಪಶ್ಚಿಮ ಘಟ್ಟದ ಬೆಟ್ಟಸಾಲುಗಳು ಕಾಣುತ್ತವೆ. ಬೆಳಕು ಬದಲಾದಂತೆ ಹತ್ತಿರದ ಇಳಿಜಾರು ಮತ್ತು ದೂರದ ಬೆಟ್ಟಗಳ ನಡುವಿನ ಆಳ ಸ್ಪಷ್ಟವಾಗುತ್ತದೆ.",
+      "walk": "ಮಾಗೋಡು ಬಳಿಯ ಗುರುತಿಸಿದ ವೀಕ್ಷಣಾ ದಾರಿ ಬಳಸಿ, ನಿಗದಿತ ವೀಕ್ಷಣಾ ಅಂಚಿನಲ್ಲೇ ನಿಲ್ಲಿ. ರಸ್ತೆ ಕತ್ತಲಾಗುವ ಮುನ್ನ ಮರಳಿ.",
+      "question": "ಮಾಗೋಡು ಜಲಪಾತದ ಜೊತೆ ಸೇರಿಸಬಹುದೇ?",
+      "answer": "ಹೌದು. ಎರಡೂ ವೀಕ್ಷಣಾ ಸ್ಥಳಗಳಿಗೆ ಸಮಯ ಇಡಿ. ಬೆಟ್ಟದ ರಸ್ತೆಯಲ್ಲಿ ಮಂಜಿದ್ದರೆ ನಿಧಾನ ಪ್ರಯಾಣಕ್ಕೆ ಸಮಯ ಕೊಡಿ."
+    }
+  },
+  "dandeli-wildlife-sanctuary": {
+    "en": {
+      "background": "Dandeli’s protected forest forms part of the Kali Tiger Reserve landscape. Tall riverine trees and dense canopy are as much a feature of the visit as animal sightings.",
+      "walk": "Begin with your booked activity’s reporting point, follow the designated route with forest staff, and allow time for the transfer back into Dandeli.",
+      "question": "Can I use the sanctuary map pin as a safari entrance?",
+      "answer": "Use the gate and reporting point on your activity confirmation. The sanctuary covers several forest areas."
+    },
+    "kn": {
+      "background": "ದಾಂಡೇಲಿಯ ಸಂರಕ್ಷಿತ ಕಾಡು ಕಾಳಿ ಹುಲಿ ಸಂರಕ್ಷಿತ ಪ್ರದೇಶದ ಭಾಗ. ಎತ್ತರದ ನದಿದಡದ ಮರಗಳು ಮತ್ತು ದಟ್ಟ ಮೇಲ್ಛಾವಣಿಯೂ ಪ್ರಾಣಿಗಳ ವೀಕ್ಷಣೆಯಷ್ಟೇ ಗಮನಾರ್ಹ.",
+      "walk": "ಕಾಯ್ದಿರಿಸಿದ ಚಟುವಟಿಕೆಯ ಹಾಜರಾತಿ ಸ್ಥಳದಿಂದ ಆರಂಭಿಸಿ, ಅರಣ್ಯ ಸಿಬ್ಬಂದಿಯೊಂದಿಗೆ ನಿಗದಿತ ಮಾರ್ಗ ಅನುಸರಿಸಿ. ದಾಂಡೇಲಿಗೆ ಮರಳಲು ಸಮಯ ಕೊಡಿ.",
+      "question": "ಅಭಯಾರಣ್ಯದ ನಕ್ಷೆ ಗುರುತೇ ಸಫಾರಿ ಪ್ರವೇಶವೇ?",
+      "answer": "ಚಟುವಟಿಕೆಯ ದೃಢೀಕರಣದಲ್ಲಿರುವ ದ್ವಾರ ಮತ್ತು ಹಾಜರಾತಿ ಸ್ಥಳ ಬಳಸಿ. ಅಭಯಾರಣ್ಯ ಹಲವು ಕಾಡು ಭಾಗಗಳನ್ನು ಒಳಗೊಂಡಿದೆ."
+    }
+  },
+  "murudeshwar-temple": {
+    "en": {
+      "background": "The temple stands on a sea-facing headland. Compare the tall, tiered gopuram with the seated Shiva statue, which is approached separately inside the complex.",
+      "walk": "Enter from the temple approach, look up at the gopuram from the forecourt, then follow public paths towards the Shiva statue and coastal view.",
+      "question": "Can I visit just the exterior and seafront?",
+      "answer": "Yes. Use the public approach and keep time for the two viewpoints even if you skip the darshan queue."
+    },
+    "kn": {
+      "background": "ದೇವಾಲಯ ಸಮುದ್ರದತ್ತ ಮುಖ ಮಾಡಿದ ಭೂಶಿರದಲ್ಲಿದೆ. ಎತ್ತರದ ಹಂತಗಳ ಗೋಪುರ ಮತ್ತು ಸಂಕೀರ್ಣದೊಳಗೆ ಪ್ರತ್ಯೇಕ ದಾರಿಯಿರುವ ಕುಳಿತ ಶಿವಮೂರ್ತಿಯನ್ನು ಹೋಲಿಸಿ.",
+      "walk": "ದೇವಾಲಯದ ದಾರಿಯಿಂದ ಬಂದು ಮುಂಭಾಗದ ಅಂಗಳದಿಂದ ಗೋಪುರ ನೋಡಿ. ಬಳಿಕ ಸಾರ್ವಜನಿಕ ದಾರಿಯಲ್ಲಿ ಶಿವಮೂರ್ತಿ ಮತ್ತು ಸಮುದ್ರದ ನೋಟದ ಕಡೆ ಹೋಗಿ.",
+      "question": "ಹೊರಭಾಗ ಮತ್ತು ಸಮುದ್ರತೀರವನ್ನು ಮಾತ್ರ ನೋಡಬಹುದೇ?",
+      "answer": "ಹೌದು. ಸಾರ್ವಜನಿಕ ದಾರಿ ಬಳಸಿ. ದರ್ಶನದ ಸರದಿ ಬಿಟ್ಟರೂ ಎರಡೂ ನೋಟಗಳಿಗೆ ಸಮಯ ಇಡಿ."
+    }
+  },
+  "karwar-beach": {
+    "en": {
+      "background": "The city beach commemorates Rabindranath Tagore and faces the open sea beside Karwar’s naval museum. The waterfront brings together the shore and the maritime history of the town.",
+      "walk": "Walk from the town-side access along the waterfront, then use the road-side entrance if adding the warship museum.",
+      "question": "Is the museum included in a beach stop?",
+      "answer": "Give the museum its own time and check its admission separately. The beach works as a short stop on its own."
+    },
+    "kn": {
+      "background": "ನಗರದ ಈ ತೀರಕ್ಕೆ ರವೀಂದ್ರನಾಥ ಟಾಗೋರರ ಹೆಸರು ಇಟ್ಟಿದೆ ಮತ್ತು ಇದು ಕಾರವಾರದ ನೌಕಾ ಸಂಗ್ರಹಾಲಯದ ಪಕ್ಕದಲ್ಲಿದೆ. ಸಮುದ್ರದ ನೋಟ ಮತ್ತು ನಗರದ ನೌಕಾ ಇತಿಹಾಸ ಇಲ್ಲಿ ಸೇರಿವೆ.",
+      "walk": "ನಗರ ಕಡೆಯ ಪ್ರವೇಶದಿಂದ ತೀರದ ಮೇಲೆ ನಡೆಯಿರಿ. ಯುದ್ಧನೌಕೆ ಸಂಗ್ರಹಾಲಯಕ್ಕೂ ಹೋಗುವುದಾದರೆ ರಸ್ತೆ ಕಡೆಯ ಪ್ರವೇಶ ಬಳಸಿ.",
+      "question": "ಕಡಲತೀರದ ಭೇಟಿಯಲ್ಲೇ ಸಂಗ್ರಹಾಲಯ ಸೇರಿಸಬಹುದೇ?",
+      "answer": "ಸಂಗ್ರಹಾಲಯಕ್ಕೆ ಪ್ರತ್ಯೇಕ ಸಮಯ ಕೊಟ್ಟು ಪ್ರವೇಶ ವಿಚಾರಿಸಿ. ಕಡಲತೀರವನ್ನೇ ಚಿಕ್ಕ ಭೇಟಿಯಾಗಿ ನೋಡಬಹುದು."
+    }
+  },
+  "devbagh-beach": {
+    "en": {
+      "background": "Devbagh’s position near the Kali mouth explains the changing view between sheltered estuary water and the Arabian Sea. The distant headlands help orient you to Karwar’s coast.",
+      "walk": "Agree on your access and return with the provider, look over the river-sea meeting from the shore and turn back on dry sand.",
+      "question": "Does a resort booking apply to the whole beach?",
+      "answer": "Ask your provider which landing and shore access your arrangement covers, and where the return begins."
+    },
+    "kn": {
+      "background": "ಕಾಳಿ ನದಿಮುಖದ ಬಳಿ ಇರುವ ದೇವಬಾಗಿನಲ್ಲಿ ಶಾಂತ ನದೀಮುಖದಿಂದ ತೆರೆದ ಅರಬ್ಬಿ ಸಮುದ್ರದವರೆಗೆ ದೃಶ್ಯ ಬದಲಾಗುತ್ತದೆ. ದೂರದ ಭೂಶಿರಗಳಿಂದ ಕಾರವಾರದ ಕರಾವಳಿಯ ದಿಕ್ಕು ತಿಳಿಯುತ್ತದೆ.",
+      "walk": "ಸೇವಾದಾರರೊಂದಿಗೆ ಪ್ರವೇಶ ಮತ್ತು ಮರಳುವ ವ್ಯವಸ್ಥೆ ಮಾಡಿ. ತೀರದಿಂದ ನದಿ ಮತ್ತು ಸಮುದ್ರ ಸೇರುವುದನ್ನು ನೋಡಿ, ಒಣ ಮರಳಿನಲ್ಲೇ ಮರಳಿ.",
+      "question": "ವಸತಿಗೃಹದ ಕಾಯ್ದಿರಿಸುವಿಕೆ ಇಡೀ ತೀರಕ್ಕೆ ಅನ್ವಯಿಸುತ್ತದೆಯೇ?",
+      "answer": "ನಿಮ್ಮ ವ್ಯವಸ್ಥೆಯಲ್ಲಿ ಯಾವ ತಂಗುದಾಣ ಮತ್ತು ತೀರದ ಪ್ರವೇಶ ಸೇರಿದೆ, ಮರಳುವ ಸ್ಥಳ ಎಲ್ಲಿದೆ ಎಂದು ಸೇವಾದಾರರನ್ನು ಕೇಳಿ."
+    }
+  },
+  "majali-beach": {
+    "en": {
+      "background": "This open shore lies near the Goa border and is backed by fishing settlements. Its long sand line makes a clear contrast with the dark, enclosed cove at Tilmati.",
+      "walk": "From the Majali village access, walk along open sand with the entry path in view. Turn back at your chosen time instead of continuing into the Tilmati approach.",
+      "question": "Which beach should I pick for an easier walk?",
+      "answer": "Choose Majali for the open sand and village road access. Set aside a separate stop for Tilmati."
+    },
+    "kn": {
+      "background": "ಗೋವಾ ಗಡಿಯ ಬಳಿಯ ತೆರೆದ ತೀರದ ಹಿಂದೆ ಮೀನುಗಾರರ ವಸತಿಗಳಿವೆ. ಉದ್ದನೆಯ ಮರಳುತೀರವು ತಿಳ್ಮಾತಿಯ ಕತ್ತಲೆ ಬಣ್ಣದ ಸಣ್ಣ ಕೊಲ್ಲಿಗಿಂತ ಭಿನ್ನವಾಗಿದೆ.",
+      "walk": "ಮಾಜಾಳಿ ಊರಿನ ಪ್ರವೇಶದಿಂದ ದಾರಿ ಕಣ್ಣಿಗೆ ಕಾಣುವಂತೆ ಮರಳಿನ ಮೇಲೆ ನಡೆಯಿರಿ. ತಿಳ್ಮಾತಿ ದಾರಿಯತ್ತ ಮುಂದುವರಿಯದೆ ನಿಗದಿಪಡಿಸಿದ ಸಮಯಕ್ಕೆ ಹಿಂದಿರುಗಿ.",
+      "question": "ಸರಳ ನಡಿಗೆಗೆ ಯಾವ ತೀರ ಆಯ್ದುಕೊಳ್ಳಲಿ?",
+      "answer": "ತೆರೆದ ಮರಳು ಮತ್ತು ಊರಿನ ರಸ್ತೆ ಪ್ರವೇಶಕ್ಕಾಗಿ ಮಾಜಾಳಿ ಆಯ್ದುಕೊಳ್ಳಿ. ತಿಳ್ಮಾತಿಗೆ ಪ್ರತ್ಯೇಕ ಸಮಯ ಇಡಿ."
+    }
+  },
+  "kurumgad-island": {
+    "en": {
+      "background": "The island’s turtle-like outline gives it its name, and the Narasimha shrine connects the island to a local pilgrimage tradition. Its shape is easiest to read from the boat approach.",
+      "walk": "From the agreed landing follow only the permitted approach to the shrine area, then return to the landing before the boat’s departure.",
+      "question": "Can I visit without landing?",
+      "answer": "Ask the boat operator for a circuit that stays offshore if you only want the island profile."
+    },
+    "kn": {
+      "background": "ಆಮೆಯಂಥ ಹೊರರೇಖೆಯಿಂದ ದ್ವೀಪಕ್ಕೆ ಹೆಸರು ಬಂದಿದೆ. ನರಸಿಂಹ ದೇವಾಲಯ ಸ್ಥಳೀಯ ಯಾತ್ರಾ ಪರಂಪರೆಯ ಭಾಗ. ದೋಣಿಯಿಂದ ಹತ್ತಿರವಾಗುವಾಗ ಆಕಾರ ಚೆನ್ನಾಗಿ ಕಾಣುತ್ತದೆ.",
+      "walk": "ನಿಗದಿಪಡಿಸಿದ ತಂಗುದಾಣದಿಂದ ಅನುಮತಿ ಇರುವ ದಾರಿಯಲ್ಲೇ ದೇವಾಲಯದ ಬಳಿಗೆ ಹೋಗಿ. ದೋಣಿ ಹೊರಡುವ ಮುನ್ನ ಅಲ್ಲಿಗೇ ಮರಳಿ.",
+      "question": "ದ್ವೀಪದಲ್ಲಿ ಇಳಿಯದೆ ನೋಡಬಹುದೇ?",
+      "answer": "ದ್ವೀಪದ ಹೊರರೇಖೆ ಮಾತ್ರ ನೋಡಬೇಕಿದ್ದರೆ ಇಳಿಯದೆ ಸುತ್ತುವ ವಿಹಾರದ ಬಗ್ಗೆ ದೋಣಿ ನಿರ್ವಾಹಕರನ್ನು ಕೇಳಿ."
+    }
+  },
+  "kasarkod-eco-beach": {
+    "en": {
+      "background": "Kasarkod’s Eco Beach is a managed Blue Flag visitor area. The entry path separates the visitor facilities from the open sand, making a short out-and-back shore walk easy to plan.",
+      "walk": "Enter at the signed Eco Beach gate, read the flagged-area notices, then walk a short stretch of dry sand and return to the same gate.",
+      "question": "Which map result should I choose?",
+      "answer": "Use the signed Eco Beach entrance in Kasarkod when you want the managed visitor area."
+    },
+    "kn": {
+      "background": "ಕಾಸರಕೋಡಿನ ಪರಿಸರ ಕಡಲತೀರವು ಬ್ಲೂ ಫ್ಲ್ಯಾಗ್ ಸಂದರ್ಶಕ ಪ್ರದೇಶ. ಪ್ರವೇಶದ ದಾರಿ ಸೌಲಭ್ಯಗಳ ಜಾಗ ಮತ್ತು ತೆರೆದ ಮರಳನ್ನು ಬೇರ್ಪಡಿಸುವುದರಿಂದ ಚಿಕ್ಕ ನಡಿಗೆ ಯೋಜಿಸಲು ಅನುಕೂಲ.",
+      "walk": "ಗುರುತಿಸಿದ ಪರಿಸರ ಕಡಲತೀರದ ದ್ವಾರದಿಂದ ಬಂದು ಧ್ವಜ ಇರುವ ಭಾಗದ ಸೂಚನೆ ಓದಿ. ಸ್ವಲ್ಪ ದೂರ ಒಣ ಮರಳಿನಲ್ಲಿ ನಡೆದು ಅದೇ ದ್ವಾರಕ್ಕೆ ಮರಳಿ.",
+      "question": "ನಕ್ಷೆಯಲ್ಲಿ ಯಾವ ಫಲಿತಾಂಶ ಆಯ್ದುಕೊಳ್ಳಬೇಕು?",
+      "answer": "ಸಂದರ್ಶಕರಿಗಾಗಿ ವ್ಯವಸ್ಥೆ ಇರುವ ಪ್ರದೇಶಕ್ಕೆ ಕಾಸರಕೋಡಿನ ಗುರುತಿಸಿದ ಪರಿಸರ ಕಡಲತೀರದ ದ್ವಾರ ಬಳಸಿ."
+    }
+  },
+  "ins-chapal-museum": {
+    "en": {
+      "background": "INS Chapal was a missile boat in the Indian Navy. Its compact hull, bridge and deck fittings show how a small naval vessel was laid out for operations.",
+      "walk": "Begin at the street-side museum entrance, view the full hull from outside, and follow the marked visitor route aboard when open.",
+      "question": "Can I still see the ship when boarding is closed?",
+      "answer": "Use the public waterfront approach for an exterior view and keep the museum entrance clear."
+    },
+    "kn": {
+      "background": "ಐಎನ್‌ಎಸ್ ಚಪಲ್ ಭಾರತೀಯ ನೌಕಾಪಡೆಯ ಕ್ಷಿಪಣಿ ನೌಕೆಯಾಗಿತ್ತು. ಅದರ ಸಣ್ಣ ಹೊರಕವಚ, ನಿಯಂತ್ರಣ ಕೊಠಡಿ ಮತ್ತು ಮೇಲ್ತಟ್ಟೆಯ ಉಪಕರಣಗಳು ನೌಕೆಯ ವಿನ್ಯಾಸವನ್ನು ತೋರಿಸುತ್ತವೆ.",
+      "walk": "ರಸ್ತೆ ಕಡೆಯ ಸಂಗ್ರಹಾಲಯದ ಪ್ರವೇಶದಿಂದ ಆರಂಭಿಸಿ ಹೊರಗಿನಿಂದ ಇಡೀ ನೌಕೆಯನ್ನು ನೋಡಿ. ನೌಕೆ ತೆರೆದಿದ್ದರೆ ಗುರುತಿಸಿದ ಸಂದರ್ಶಕರ ದಾರಿ ಅನುಸರಿಸಿ.",
+      "question": "ನೌಕೆಯೊಳಗೆ ಪ್ರವೇಶ ಮುಚ್ಚಿದ್ದರೂ ಹಡಗು ಕಾಣುತ್ತದೆಯೇ?",
+      "answer": "ಹೊರನೋಟಕ್ಕೆ ಸಾರ್ವಜನಿಕ ತೀರದ ದಾರಿ ಬಳಸಿ. ಸಂಗ್ರಹಾಲಯದ ಪ್ರವೇಶಕ್ಕೆ ಅಡ್ಡಿಯಾಗಬೇಡಿ."
+    }
+  },
+  "unchalli-falls": {
+    "en": {
+      "background": "The Aghanashini River falls over a steep face at Unchalli. The forested gorge and the spread of the falling water are best seen together from the designated viewpoints.",
+      "walk": "From the Heggarne approach follow the marked descent, stop at the lookout that suits your group and reserve time for the uphill return.",
+      "question": "Do I need to descend to the river?",
+      "answer": "No. The designated lookouts give a cross-gorge view without going down to the river."
+    },
+    "kn": {
+      "background": "ಉಂಚಳ್ಳಿಯಲ್ಲಿ ಅಘನಾಶಿನಿ ನದಿ ಕಡಿದಾದ ಬಂಡೆಯಿಂದ ಧುಮುಕುತ್ತದೆ. ಕಾಡಿನ ಕಣಿವೆ ಮತ್ತು ಹರಡುವ ಧಾರೆ ಗುರುತಿಸಿದ ವೀಕ್ಷಣಾ ಸ್ಥಳಗಳಿಂದ ಒಟ್ಟಿಗೆ ಕಾಣುತ್ತವೆ.",
+      "walk": "ಹೆಗ್ಗರಣೆ ಕಡೆಯಿಂದ ಗುರುತಿಸಿದ ಇಳಿಜಾರು ದಾರಿ ಹಿಡಿಯಿರಿ. ನಿಮ್ಮ ಗುಂಪಿಗೆ ಸರಿಹೊಂದುವ ವೀಕ್ಷಣಾ ಸ್ಥಳದಲ್ಲಿ ನಿಲ್ಲಿ. ಮರಳಿ ಮೇಲೆ ಹತ್ತಲು ಸಮಯ ಇಡಿ.",
+      "question": "ನದಿಯವರೆಗೆ ಇಳಿಯಬೇಕೇ?",
+      "answer": "ಬೇಡ. ಗುರುತಿಸಿದ ವೀಕ್ಷಣಾ ಸ್ಥಳಗಳಿಂದ ನದಿಗೆ ಇಳಿಯದೆ ಕಣಿವೆಯ ಆಚೆಗೆ ನೋಡಬಹುದು."
+    }
+  },
+  "sonda-vadiraja-mutt": {
+    "en": {
+      "background": "Sonda is associated with the scholar and saint Vadiraja. The monastery’s courtyard and shrines remain part of an active worship complex.",
+      "walk": "Enter through the monastery approach, follow the darshan directions, then look around the permitted courtyard before returning to the entrance.",
+      "question": "Can I treat this as a quick architecture stop?",
+      "answer": "Allow time for darshan queues and temple etiquette. Ask before taking photos in worship areas."
+    },
+    "kn": {
+      "background": "ಸೋದೆಗೆ ವಿದ್ವಾಂಸ ಮತ್ತು ಸಂತ ವಾದಿರಾಜರ ಸಂಬಂಧವಿದೆ. ಮಠದ ಅಂಗಳ ಮತ್ತು ಸನ್ನಿಧಿಗಳಲ್ಲಿ ಇಂದಿಗೂ ಪೂಜೆ ನಡೆಯುತ್ತದೆ.",
+      "walk": "ಮಠದ ದಾರಿಯಿಂದ ಬಂದು ದರ್ಶನದ ಸೂಚನೆಗಳನ್ನು ಅನುಸರಿಸಿ. ಪ್ರವೇಶಕ್ಕೆ ಮರಳುವ ಮೊದಲು ಅನುಮತಿ ಇರುವ ಅಂಗಳ ನೋಡಿ.",
+      "question": "ಕಟ್ಟಡ ನೋಡಲು ಚಿಕ್ಕ ಭೇಟಿ ಸಾಕೇ?",
+      "answer": "ದರ್ಶನದ ಸರದಿ ಮತ್ತು ಆಚರಣೆಗಳಿಗೆ ಸಮಯ ಇಡಿ. ಪೂಜಾ ಸ್ಥಳದಲ್ಲಿ ಚಿತ್ರ ತೆಗೆಯುವ ಮುನ್ನ ಕೇಳಿ."
+    }
+  },
+  "madhukeshwara-temple": {
+    "en": {
+      "background": "Banavasi was a Kadamba capital, and Madhukeshwara is the town’s principal historic temple. The pillars, Nandi and stone carvings reward a slow look across the halls.",
+      "walk": "Use the main temple entrance from central Banavasi, pause at the Nandi, then compare the pillars and stone surfaces from the permitted visitor areas.",
+      "question": "What detail should I look for first?",
+      "answer": "Look at how the pillars frame the view from Nandi towards the inner part of the temple."
+    },
+    "kn": {
+      "background": "ಬನವಾಸಿ ಕದಂಬರ ರಾಜಧಾನಿಯಾಗಿತ್ತು. ಮಧುಕೇಶ್ವರ ಇಲ್ಲಿನ ಪ್ರಮುಖ ಐತಿಹಾಸಿಕ ದೇವಾಲಯ. ಸಭಾಂಗಣಗಳ ಕಂಬಗಳು, ನಂದಿ ಮತ್ತು ಕಲ್ಲಿನ ಕೆತ್ತನೆಗಳನ್ನು ನಿಧಾನವಾಗಿ ನೋಡಿ.",
+      "walk": "ಬನವಾಸಿಯ ಕೇಂದ್ರದಿಂದ ಮುಖ್ಯ ದೇವಾಲಯದ ಪ್ರವೇಶ ಬಳಸಿ. ನಂದಿಯ ಬಳಿ ನಿಂತು, ಅನುಮತಿ ಇರುವ ಭಾಗದಿಂದ ಕಂಬಗಳು ಮತ್ತು ಕಲ್ಲಿನ ಮೇಲ್ಮೈಗಳನ್ನು ಹೋಲಿಸಿ.",
+      "question": "ಮೊದಲು ಯಾವ ವಿವರ ಗಮನಿಸಬೇಕು?",
+      "answer": "ನಂದಿಯಿಂದ ದೇವಾಲಯದ ಒಳಭಾಗದ ನೋಟಕ್ಕೆ ಕಂಬಗಳು ಹೇಗೆ ಚೌಕಟ್ಟು ಕೊಡುತ್ತವೆ ನೋಡಿ."
+    }
+  },
+  "dandeli-crocodile-park": {
+    "en": {
+      "background": "The park gives visitors a raised view of the Kali River habitat. Look for the low banks and sand bars used by crocodiles, and observe from the public ramp.",
+      "walk": "Enter through the park gate, settle at the raised viewing ramp, scan the waterline with binoculars and exit by the marked path.",
+      "question": "Is a close riverbank walk part of the visit?",
+      "answer": "Watch from the ramp behind the barrier. A longer lens helps without approaching the bank."
+    },
+    "kn": {
+      "background": "ಉದ್ಯಾನದ ಎತ್ತರದ ಸ್ಥಳದಿಂದ ಕಾಳಿ ನದಿಯ ಆವಾಸ ಕಾಣುತ್ತದೆ. ಮೊಸಳೆಗಳು ಬಳಸುವ ತಗ್ಗಿನ ದಡ ಮತ್ತು ಮರಳಿನ ದಿಬ್ಬಗಳನ್ನು ಸಾರ್ವಜನಿಕ ವೀಕ್ಷಣಾ ದಾರಿಯಿಂದ ಗಮನಿಸಿ.",
+      "walk": "ಉದ್ಯಾನದ ದ್ವಾರದಿಂದ ಬಂದು ಎತ್ತರದ ವೀಕ್ಷಣಾ ದಾರಿಯಲ್ಲಿ ನಿಲ್ಲಿ. ದುರ್ಬೀನಿನಿಂದ ನೀರಿನ ಅಂಚನ್ನು ನೋಡಿ ಗುರುತಿಸಿದ ದಾರಿಯಿಂದ ಹೊರಡಿ.",
+      "question": "ನದಿದಡದ ಹತ್ತಿರ ನಡಿಗೆ ಭೇಟಿಯ ಭಾಗವೇ?",
+      "answer": "ತಡೆಯ ಹಿಂದೆ ವೀಕ್ಷಣಾ ದಾರಿಯಿಂದ ನೋಡಿ. ದಡಕ್ಕೆ ಹತ್ತಿರ ಹೋಗದೆ ದೂರದ ಲೆನ್ಸ್ ಬಳಸಿ."
+    }
+  },
+  "gogarbha-shiva-cave": {
+    "en": {
+      "background": "A small Shiva shrine occupies this hillside cave near the Kudle approach. The narrow mouth, shaded interior and resident bats are the main features of the visit.",
+      "walk": "Follow the final footpath from Kudle Beach Road, pause at the sheltered opening, and keep the entrance clear before returning.",
+      "question": "Can I take photos inside?",
+      "answer": "Frame the cave from outside. Avoid flash and keep noise low around the bats and shrine."
+    },
+    "kn": {
+      "background": "ಕುಡ್ಲೆ ದಾರಿಯ ಬಳಿಯ ಗುಡ್ಡದ ಗುಹೆಯಲ್ಲಿ ಸಣ್ಣ ಶಿವ ಸನ್ನಿಧಿಯಿದೆ. ಕಿರಿದಾದ ಬಾಯಿ, ನೆರಳಿನ ಒಳಭಾಗ ಮತ್ತು ಅಲ್ಲಿನ ಬಾವಲಿಗಳು ಭೇಟಿಯ ಮುಖ್ಯ ಲಕ್ಷಣಗಳು.",
+      "walk": "ಕುಡ್ಲೆ ಕಡಲತೀರದ ರಸ್ತೆಯಿಂದ ಕೊನೆಯ ಕಾಲುದಾರಿ ಹಿಡಿಯಿರಿ. ನೆರಳಿನ ಗುಹಾಬಾಯಿಯ ಬಳಿ ನಿಂತು ಪ್ರವೇಶಕ್ಕೆ ಅಡ್ಡಿಯಾಗದೆ ಮರಳಿ.",
+      "question": "ಒಳಗೆ ಚಿತ್ರ ತೆಗೆಯಬಹುದೇ?",
+      "answer": "ಹೊರಗಿನಿಂದ ಗುಹೆಯ ಚಿತ್ರ ತೆಗೆಯಿರಿ. ಬಾವಲಿ ಮತ್ತು ಸನ್ನಿಧಿಯ ಬಳಿ ಫ್ಲ್ಯಾಶ್ ಬಳಸದೆ ಶಬ್ದ ಕಡಿಮೆ ಮಾಡಿ."
+    }
+  },
+  "attiveri-bird-sanctuary": {
+    "en": {
+      "background": "At Attiveri the reservoir, shallow margins and vegetation create different bird habitats. Spend time scanning the shoreline before following the visitor path farther.",
+      "walk": "Use the sanctuary entrance near Mundgod, start at the first usable reservoir view, and advance quietly along the designated visitor side.",
+      "question": "What should I bring for a short birdwatching visit?",
+      "answer": "Binoculars, drinking water and a long lens if you want photographs. Stay on the observation side of the bank."
+    },
+    "kn": {
+      "background": "ಅತ್ತಿವೇರಿಯ ಜಲಾಶಯ, ಆಳವಿಲ್ಲದ ಅಂಚು ಮತ್ತು ಸಸ್ಯರಾಶಿ ಬೇರೆ ಬೇರೆ ಪಕ್ಷಿ ಆವಾಸಗಳನ್ನು ಸೃಷ್ಟಿಸುತ್ತವೆ. ಮುಂದೆ ನಡೆಯುವ ಮೊದಲು ತೀರವನ್ನು ಗಮನಿಸಿ.",
+      "walk": "ಮುಂಡಗೋಡದ ಬಳಿಯ ಪಕ್ಷಿಧಾಮದ ಪ್ರವೇಶ ಬಳಸಿ. ಜಲಾಶಯ ಕಾಣುವ ಮೊದಲ ವೀಕ್ಷಣಾ ಸ್ಥಳದಿಂದ ಆರಂಭಿಸಿ ಗುರುತಿಸಿದ ಸಂದರ್ಶಕರ ಭಾಗದಲ್ಲಿ ನಿಶ್ಶಬ್ದವಾಗಿ ನಡೆಯಿರಿ.",
+      "question": "ಚಿಕ್ಕ ಪಕ್ಷಿವೀಕ್ಷಣೆಗೆ ಏನು ತರಬೇಕು?",
+      "answer": "ದುರ್ಬೀನು, ಕುಡಿಯುವ ನೀರು ಮತ್ತು ಚಿತ್ರಕ್ಕೆ ದೂರದ ಲೆನ್ಸ್ ತನ್ನಿ. ದಡದ ವೀಕ್ಷಣಾ ಭಾಗದಲ್ಲೇ ಇರಿ."
+    }
+  },
+  "idagunji-temple": {
+    "en": {
+      "background": "The temple is centred on the standing image of Ganapati. The entrance and forecourt give visitors a sense of the shrine layout before joining the worship queue.",
+      "walk": "Alight at the village temple approach, follow the darshan queue, then return through the forecourt to your pickup point.",
+      "question": "How do I avoid arriving in the afternoon break?",
+      "answer": "Use the temple’s published morning or late-afternoon session when setting your departure from Honnavar."
+    },
+    "kn": {
+      "background": "ನಿಂತಿರುವ ಗಣಪತಿ ಮೂರ್ತಿಯೇ ದೇವಾಲಯದ ಕೇಂದ್ರ. ದರ್ಶನದ ಸರದಿಗೆ ಸೇರುವ ಮುನ್ನ ಪ್ರವೇಶ ಮತ್ತು ಮುಂಭಾಗದ ಅಂಗಳದಿಂದ ಸನ್ನಿಧಿಯ ವಿನ್ಯಾಸ ತಿಳಿಯುತ್ತದೆ.",
+      "walk": "ಊರಿನ ದೇವಾಲಯದ ದಾರಿಯಲ್ಲಿ ಇಳಿದು ದರ್ಶನದ ಸರದಿ ಅನುಸರಿಸಿ. ಬಳಿಕ ಮುಂಭಾಗದ ಅಂಗಳದ ಮೂಲಕ ವಾಹನದ ಸ್ಥಳಕ್ಕೆ ಮರಳಿ.",
+      "question": "ಮಧ್ಯಾಹ್ನದ ವಿರಾಮಕ್ಕೆ ಬರುವುದನ್ನು ಹೇಗೆ ತಪ್ಪಿಸಲಿ?",
+      "answer": "ಹೊನ್ನಾವರದಿಂದ ಹೊರಡುವ ಸಮಯವನ್ನು ದೇವಾಲಯ ಪ್ರಕಟಿಸಿದ ಬೆಳಗಿನ ಅಥವಾ ಸಂಜೆ ದರ್ಶನದ ಅವಧಿಗೆ ಹೊಂದಿಸಿ."
+    }
+  },
+  "sadashivgad-fort": {
+    "en": {
+      "background": "The hill above the Kali River crossing shows why the fort’s position mattered. Look for the relationship between the surviving fort structures, the bridge and the river mouth.",
+      "walk": "Cross from Karwar, use the Sadashivgad hill approach and pause at the public view towards the estuary before returning down the same road.",
+      "question": "Which destination should I give my driver?",
+      "answer": "Use Sadashivgad Fort on the north side of the Kali crossing and agree on the hill approach for pickup."
+    },
+    "kn": {
+      "background": "ಕಾಳಿ ನದಿಯ ಸೇತುವೆಯ ಮೇಲಿನ ಗುಡ್ಡ ಕೋಟೆಯ ಸ್ಥಳ ಏಕೆ ಮುಖ್ಯವಾಗಿತ್ತು ಎಂಬುದನ್ನು ತೋರಿಸುತ್ತದೆ. ಉಳಿದ ಕೋಟೆಯ ಭಾಗಗಳು, ಸೇತುವೆ ಮತ್ತು ನದೀಮುಖದ ಸಂಬಂಧ ಗಮನಿಸಿ.",
+      "walk": "ಕಾರವಾರದಿಂದ ನದಿ ದಾಟಿ ಸದಾಶಿವಗಡದ ಗುಡ್ಡದ ದಾರಿ ಬಳಸಿ. ಸಾರ್ವಜನಿಕ ಸ್ಥಳದಿಂದ ನದೀಮುಖ ನೋಡಿ ಅದೇ ದಾರಿಯಲ್ಲಿ ಕೆಳಗೆ ಮರಳಿ.",
+      "question": "ಚಾಲಕರಿಗೆ ಯಾವ ಗುರಿ ಹೇಳಬೇಕು?",
+      "answer": "ಕಾಳಿ ಸೇತುವೆಯ ಉತ್ತರದ ಸದಾಶಿವಗಡ ಕೋಟೆ ಎಂದು ಹೇಳಿ. ಗುಡ್ಡದ ದಾರಿಯಲ್ಲಿ ಮರಳುವ ವಾಹನದ ಸ್ಥಳ ನಿಗದಿಪಡಿಸಿ."
+    }
+  },
+  "oyster-rock-lighthouse": {
+    "en": {
+      "background": "The lighthouse on Devad Gudda began operating in 1864. The masonry tower and lantern room are set above a rocky island approached from Karwar by boat.",
+      "walk": "Agree on the Karwar boarding point and the return. Treat the approach view as the main stop, and land only when access is arranged and permitted.",
+      "question": "Does the lighthouse ticket include the boat?",
+      "answer": "Use the lighthouse ticket portal for admission and confirm the boat separately in Karwar."
+    },
+    "kn": {
+      "background": "ದೇವದ ಗುಡ್ಡದ ದೀಪಸ್ತಂಭ 1864ರಲ್ಲಿ ಕಾರ್ಯಾರಂಭ ಮಾಡಿತು. ಕಲ್ಲಿನ ಗೋಪುರ ಮತ್ತು ದೀಪದ ಕೊಠಡಿ ಕಾರವಾರದಿಂದ ದೋಣಿಯಲ್ಲಿ ತಲುಪುವ ಬಂಡೆದ್ವೀಪದ ಮೇಲಿವೆ.",
+      "walk": "ಕಾರವಾರದಲ್ಲಿ ದೋಣಿ ಹತ್ತುವ ಸ್ಥಳ ಮತ್ತು ಮರಳುವ ವ್ಯವಸ್ಥೆ ನಿಗದಿಪಡಿಸಿ. ಹತ್ತಿರದಿಂದ ಸಿಗುವ ನೋಟವನ್ನೇ ಮುಖ್ಯವಾಗಿಡಿ. ಅನುಮತಿ ಮತ್ತು ವ್ಯವಸ್ಥೆ ಇದ್ದಾಗ ಮಾತ್ರ ಇಳಿಯಿರಿ.",
+      "question": "ದೀಪಸ್ತಂಭದ ಟಿಕೆಟ್‌ನಲ್ಲಿ ದೋಣಿ ಸೇರಿದೆಯೇ?",
+      "answer": "ಪ್ರವೇಶಕ್ಕೆ ದೀಪಸ್ತಂಭದ ಟಿಕೆಟ್ ತಾಣ ಬಳಸಿ. ದೋಣಿಯನ್ನು ಕಾರವಾರದಲ್ಲಿ ಪ್ರತ್ಯೇಕವಾಗಿ ನಿಗದಿಪಡಿಸಿ."
+    }
+  },
+  "sahasralinga": {
+    "en": {
+      "background": "The granite carvings in the Shalmala riverbed are part of an active pilgrimage landscape. Lower water exposes the forms and the channels that pass between them.",
+      "walk": "Follow the signed bank access near Hulgol, view several stretches of the river from stable ground and return by the same path.",
+      "question": "When are more carvings visible?",
+      "answer": "Look when the water is low and view the carvings from the bank. Fast water can hide them."
+    },
+    "kn": {
+      "background": "ಶಾಲ್ಮಲಾ ನದಿಪಾತ್ರದ ಕಲ್ಲಿನ ಕೆತ್ತನೆಗಳು ಯಾತ್ರಾ ಪರಂಪರೆಯ ಭಾಗ. ನೀರು ಇಳಿದಾಗ ಆಕಾರಗಳು ಮತ್ತು ಅವುಗಳ ನಡುವಿನ ಕಾಲುವೆಗಳು ಕಾಣುತ್ತವೆ.",
+      "walk": "ಹುಳಗೋಳ ಬಳಿಯ ಗುರುತಿಸಿದ ದಡದ ದಾರಿ ಅನುಸರಿಸಿ. ಗಟ್ಟಿ ನೆಲದಿಂದ ನದಿಯ ಹಲವು ಭಾಗಗಳನ್ನು ನೋಡಿ ಅದೇ ದಾರಿಯಲ್ಲಿ ಮರಳಿ.",
+      "question": "ಹೆಚ್ಚು ಕೆತ್ತನೆಗಳು ಯಾವಾಗ ಕಾಣುತ್ತವೆ?",
+      "answer": "ನೀರು ಇಳಿದಿರುವಾಗ ದಡದಿಂದ ನೋಡಿ. ವೇಗದ ಹರಿವು ಕೆತ್ತನೆಗಳನ್ನು ಮುಚ್ಚಬಹುದು."
+    }
+  },
+  "sirsi-marikamba-temple": {
+    "en": {
+      "background": "The temple is a focal point of worship in Sirsi. Its painted frontage and Kaavi-style mural work are worth viewing before joining the darshan queue.",
+      "walk": "Walk from the town-side approach to the forecourt, take in the façade, then follow the separate movement of the darshan queue.",
+      "question": "Can I combine this with Sahasralinga?",
+      "answer": "Yes. See the temple in town first and use a road transfer to the river site near Hulgol."
+    },
+    "kn": {
+      "background": "ದೇವಾಲಯ ಶಿರಸಿಯ ಪ್ರಮುಖ ಪೂಜಾ ಕೇಂದ್ರ. ದರ್ಶನದ ಸರದಿಗೆ ಸೇರುವ ಮುನ್ನ ಬಣ್ಣದ ಮುಂಭಾಗ ಮತ್ತು ಕಾವಿ ಶೈಲಿಯ ಭಿತ್ತಿಚಿತ್ರಗಳನ್ನು ನೋಡಿ.",
+      "walk": "ನಗರ ಕಡೆಯ ದಾರಿಯಿಂದ ಅಂಗಳಕ್ಕೆ ನಡೆದು ಮುಂಭಾಗ ನೋಡಿ. ಬಳಿಕ ದರ್ಶನದ ಸರದಿಯ ದಾರಿ ಅನುಸರಿಸಿ.",
+      "question": "ಸಹಸ್ರಲಿಂಗದ ಜೊತೆ ಈ ಭೇಟಿ ಸೇರಿಸಬಹುದೇ?",
+      "answer": "ಹೌದು. ಮೊದಲು ನಗರದ ದೇವಾಲಯ ನೋಡಿ, ನಂತರ ಹುಳಗೋಳ ಬಳಿಯ ನದಿ ತಾಣಕ್ಕೆ ವಾಹನದಲ್ಲಿ ಹೋಗಿ."
+    }
+  },
+  "aghanashini-estuary": {
+    "en": {
+      "background": "The estuary’s fishing, shellfish gathering and salt-tolerant rice cultivation are closely tied to the mix of sea and river water. Watch how the tide changes the islands of exposed mud.",
+      "walk": "Choose the Tadadi or Aghanashini village bank, walk only along the public approach to a clear view, and return to your agreed pickup or landing.",
+      "question": "Which bank should I choose?",
+      "answer": "Use Tadadi from Gokarna and Aghanashini village from Kumta. Arrange the crossing separately if combining both banks."
+    },
+    "kn": {
+      "background": "ನದಿ ಮತ್ತು ಸಮುದ್ರದ ನೀರಿನ ಮಿಶ್ರಣಕ್ಕೆ ಮೀನುಗಾರಿಕೆ, ಚಿಪ್ಪುಜೀವಿಗಳ ಸಂಗ್ರಹ ಮತ್ತು ಉಪ್ಪನ್ನು ತಾಳುವ ಭತ್ತದ ಕೃಷಿ ಬೆಸೆದಿವೆ. ಉಬ್ಬರವಿಳಿತದಿಂದ ಹೊರಗೆ ಕಾಣುವ ಕೆಸರಿನ ದಿಬ್ಬಗಳು ಹೇಗೆ ಬದಲಾಗುತ್ತವೆ ನೋಡಿ.",
+      "walk": "ತದಡಿ ಅಥವಾ ಅಘನಾಶಿನಿ ಊರಿನ ದಡ ಆಯ್ದು ಸಾರ್ವಜನಿಕ ದಾರಿಯಲ್ಲೇ ಸ್ಪಷ್ಟ ನೋಟ ಸಿಗುವವರೆಗೆ ನಡೆಯಿರಿ. ನಿಗದಿಪಡಿಸಿದ ವಾಹನದ ಸ್ಥಳ ಅಥವಾ ದೋಣಿ ತಂಗುದಾಣಕ್ಕೆ ಮರಳಿ.",
+      "question": "ಯಾವ ದಡಕ್ಕೆ ಹೋಗಬೇಕು?",
+      "answer": "ಗೋಕರ್ಣದಿಂದ ತದಡಿ ಮತ್ತು ಕುಮಟಾದಿಂದ ಅಘನಾಶಿನಿ ಊರಿನ ದಡ ಬಳಸಿ. ಎರಡೂ ದಡಗಳಿಗೆ ಹೋಗುವುದಾದರೆ ದೋಣಿಯನ್ನು ಪ್ರತ್ಯೇಕವಾಗಿ ಏರ್ಪಡಿಸಿ."
+    }
+  },
+  "tadri-port": {
+    "en": {
+      "background": "Tadadi is a working fishing harbour at the mouth of the Aghanashini. From the public approach you can see why the sheltered estuary is useful for mooring small vessels.",
+      "walk": "Arrive at the road approach, ask for the passenger landing and watch the boats from the public side while you arrange the onward crossing.",
+      "question": "Does the fishing quay double as the ferry waiting area?",
+      "answer": "Ask harbour staff or the ferry crew where to wait. Keep unloading lanes clear."
+    },
+    "kn": {
+      "background": "ತದಡಿ ಅಘನಾಶಿನಿ ನದೀಮುಖದ ಕಾರ್ಯನಿರತ ಮೀನುಗಾರಿಕಾ ಬಂದರು. ಸಾರ್ವಜನಿಕ ದಾರಿಯಿಂದ ಸಣ್ಣ ದೋಣಿಗಳನ್ನು ನಿಲ್ಲಿಸಲು ಆಸರೆಯ ನದೀಮುಖ ಏಕೆ ಅನುಕೂಲ ಎಂಬುದು ಕಾಣುತ್ತದೆ.",
+      "walk": "ರಸ್ತೆ ದಾರಿಯಿಂದ ಬಂದು ಪ್ರಯಾಣಿಕರ ದೋಣಿ ತಂಗುದಾಣ ಕೇಳಿ. ಮುಂದಿನ ದಾಟುವಿಕೆ ನಿಗದಿಪಡಿಸುವಾಗ ಸಾರ್ವಜನಿಕ ಕಡೆಯಿಂದ ದೋಣಿಗಳನ್ನು ನೋಡಿ.",
+      "question": "ಮೀನು ಇಳಿಸುವ ದೋಣಿಕಟ್ಟೆಯೇ ಪ್ರಯಾಣಿಕರು ಕಾಯುವ ಸ್ಥಳವೇ?",
+      "answer": "ಕಾಯುವ ಜಾಗವನ್ನು ಬಂದರಿನ ಸಿಬ್ಬಂದಿ ಅಥವಾ ದೋಣಿಯ ಸಿಬ್ಬಂದಿಯ ಬಳಿ ಕೇಳಿ. ಮೀನು ಇಳಿಸುವ ದಾರಿಗೆ ಅಡ್ಡಿಯಾಗಬೇಡಿ."
+    }
+  },
+  "nirvana-beach": {
+    "en": {
+      "background": "Nirvana occupies the Kumta-side shore beyond the estuary. The long sweep of sand and the rocky headland help you orient yourself after reaching the coast from Kagal.",
+      "walk": "From the Kagal road access, note the entry path, walk along dry sand for half your allotted time, then turn back to the same pickup.",
+      "question": "Can I get there if the Tadadi ferry is suspended?",
+      "answer": "Yes. Take the road via Kumta and Kagal and arrange the pickup before starting your shore walk."
+    },
+    "kn": {
+      "background": "ನಿರ್ವಾಣ ಕಡಲತೀರ ನದೀಮುಖದ ಆಚೆ ಕುಮಟಾ ಕಡೆಯಲ್ಲಿದೆ. ಕಾಗಲ್‌ನಿಂದ ತಲುಪಿದ ಬಳಿಕ ಉದ್ದ ಮರಳುತೀರ ಮತ್ತು ಬಂಡೆಯ ಭೂಶಿರ ದಿಕ್ಕು ಗುರುತಿಸಲು ನೆರವಾಗುತ್ತವೆ.",
+      "walk": "ಕಾಗಲ್ ರಸ್ತೆಯ ಪ್ರವೇಶದಿಂದ ಇಳಿದ ದಾರಿ ಗುರುತಿಟ್ಟುಕೊಳ್ಳಿ. ನಿಗದಿತ ಸಮಯದ ಅರ್ಧದವರೆಗೆ ಒಣ ಮರಳಿನಲ್ಲಿ ನಡೆದು ಅದೇ ವಾಹನದ ಸ್ಥಳಕ್ಕೆ ಮರಳಿ.",
+      "question": "ತದಡಿ ದೋಣಿ ನಿಂತರೆ ಅಲ್ಲಿಗೆ ಹೋಗಬಹುದೇ?",
+      "answer": "ಹೌದು. ಕುಮಟಾ ಮತ್ತು ಕಾಗಲ್ ಮೂಲಕ ರಸ್ತೆಯಲ್ಲಿ ಬಂದು ಕಡಲತೀರದಲ್ಲಿ ನಡೆಯುವ ಮೊದಲು ಮರಳುವ ವಾಹನವನ್ನು ನಿಗದಿಪಡಿಸಿ."
+    }
+  }
+}
