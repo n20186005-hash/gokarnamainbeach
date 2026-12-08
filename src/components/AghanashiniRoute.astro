@@ -1,0 +1,55 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { nearbyAlternates, nearbyLabels, nearbyPath, nearbyPlaces, placeMap, type Language } from '../data/nearby';
+import { aghanashiniRouteCopy, aghanashiniRouteSlug, aghanashiniRouteSources, aghanashiniStopSlugs } from '../data/aghanashini-route';
+
+interface Props { lang: Language }
+const { lang } = Astro.props;
+const copy = aghanashiniRouteCopy[lang];
+const labels = nearbyLabels[lang];
+const stops = aghanashiniStopSlugs.map((slug, index) => {
+  const stop = nearbyPlaces.find((place) => place.slug === slug);
+  const step = copy.stops[index];
+  if (!stop || !step) throw new Error(`Missing route stop: ${slug}`);
+  return { stop, step };
+});
+const road = new URL('https://www.google.com/maps/dir/');
+road.search = new URLSearchParams({
+  api: '1', origin: 'Tadadi Port, Gokarna, Karnataka', destination: 'Nirvana Beach, Kagal, Kumta, Karnataka',
+  waypoints: 'Kumta, Uttara Kannada, Karnataka', travelmode: 'driving',
+}).toString();
+---
+<BaseLayout lang={lang} title={copy.title} description={copy.description} alternates={nearbyAlternates(aghanashiniRouteSlug)}>
+  <section class="shell py-14 md:py-20">
+    <div class="flex flex-wrap justify-between gap-4 text-sm font-bold text-ocean-700">
+      <a href={nearbyPath(lang)}>{labels.title}</a>
+      <a href={nearbyPath(lang === 'en' ? 'kn' : 'en', aghanashiniRouteSlug)} lang={lang === 'en' ? 'kn' : 'en'}>{labels.language}</a>
+    </div>
+    <p class="eyebrow mt-7">{copy.overview}</p>
+    <h1 class="section-title mt-3 max-w-4xl">{copy.title}</h1>
+    <p class="lead mt-5 max-w-3xl">{copy.description}</p>
+    <p class="mt-4 max-w-3xl leading-7">{copy.timing}</p>
+    <ol class="mt-8 list-decimal space-y-4 pl-5">
+      {stops.map(({ stop, step }) => (
+        <li class="card p-6">
+          <h2 class="text-xl font-black text-ocean-900"><a class="underline" href={nearbyPath(lang, stop.slug)}>{stop[lang].name}</a></h2>
+          <p class="mt-2 text-sm font-bold text-ocean-700">{step.duration}</p>
+          <p class="mt-2 leading-7">{step.instruction}</p>
+        </li>
+      ))}
+    </ol>
+    <div class="card mt-8 p-6 md:p-8">
+      <h2 class="text-xl font-black text-ocean-900">{copy.choice}</h2>
+      <p class="mt-4 leading-7">{copy.ferry}</p>
+      <p class="mt-4 leading-7">{copy.road}</p>
+      <ul class="mt-5 flex flex-wrap gap-4 text-sm font-bold text-ocean-700">
+        <li><a class="underline" href={placeMap('Tadadi Port', 'Kelaginstala, Gokarna', lang)}>{copy.northLanding}</a></li>
+        <li><a class="underline" href={placeMap('Aghanashini Ferry Point', 'Aghanashini village, Kumta', lang)}>{copy.southLanding}</a></li>
+        <li><a class="underline" href={road.href}>{copy.roadMap}</a></li>
+      </ul>
+    </div>
+    <ul class="mt-6 flex flex-wrap gap-4 text-sm text-ocean-700">
+      {Object.values(aghanashiniRouteSources).map((url, index) => <li><a class="underline" href={url}>{copy.sources[index]}</a></li>)}
+    </ul>
+  </section>
+</BaseLayout>

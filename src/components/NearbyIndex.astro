@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import { aghanashiniRouteCopy, aghanashiniRouteSlug } from '../data/aghanashini-route';
 import { nearbyAlternates, nearbyLabels, nearbyPath, nearbyPlaces } from '../data/nearby';
 import type { Language } from '../data/nearby';
 
@@ -15,6 +16,7 @@ const labels = nearbyLabels[lang];
     {Object.entries(labels.groups).map(([group, heading]) => (
       <section class="mt-12">
         <h2 class="text-2xl font-black text-ocean-900">{heading}</h2>
+        {group === 'aghanashini' && <a class="mt-4 inline-block font-bold text-ocean-700 underline" href={nearbyPath(lang, aghanashiniRouteSlug)}>{aghanashiniRouteCopy[lang].title}</a>}
         <div class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {nearbyPlaces.filter((place) => place.group === group).map((place) => (
             <a href={nearbyPath(lang, place.slug)} class="card block p-5 no-underline hover:shadow-md">
